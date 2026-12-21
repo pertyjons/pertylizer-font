@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <style>@media (prefers-color-scheme:dark){svg:root{color:#e6edf3}}</style>
+  <path fill="currentColor" fill-rule="nonzero" d="M5 3H19Q20 3 20 4V6.6Q20 7.6 19 7.6H5Q4 7.6 4 6.6V4Q4 3 5 3ZM7.6 14.4H16.4Q17 14.4 17 15V16.4Q17 17 16.4 17H7.6Q7 17 7 16.4V15Q7 14.4 7.6 14.4ZM7.6 18.8H16.4Q17 18.8 17 19.4V20.8Q17 21.4 16.4 21.4H7.6Q7 21.4 7 20.8V19.4Q7 18.8 7.6 18.8ZM7.6 10H16.4Q17 10 17 10.6V12Q17 12.6 16.4 12.6H7.6Q7 12.6 7 12V10.6Q7 10 7.6 10Z"/>
+</svg>

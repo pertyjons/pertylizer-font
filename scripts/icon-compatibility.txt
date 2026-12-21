@@ -1,0 +1,400 @@
+E000 oscillator MUSIC_2
+E001 math_oscillator FUNCTION
+E002 sub_oscillator VOLUME_DOWN
+E003 noise SIGNAL_WIFI
+E004 wavetable BAR_CHART
+E005 additive MUSIC
+E006 sampler SAMPLE
+E007 granular RHYTHM
+E008 fractal_osc SEEDLING
+E009 audio_input MIC
+E00A fm_operator FM_SYNTH
+E00B physical_modeling RESONATOR
+E00C mechanical_noise WRENCH GEAR_NOISE
+E00D wave_sine SINE
+E00E wave_saw SAWTOOTH
+E00F wave_square SQUARE
+E010 wave_triangle TRIANGLE
+E011 wave_pulse PULSE_WAVE
+E012 wave_noise RANDOM_WAVE
+E013 wave_sync HARD_SYNC
+E014 filter VCF
+E015 filter_lowpass LOWPASS
+E016 filter_highpass HIGHPASS
+E017 filter_bandpass BANDPASS
+E018 filter_notch NOTCH
+E019 filter_comb COMB
+E01A filter_ladder LADDER
+E01B eq EQUALIZER_2
+E01C eq_band BELL_CURVE
+E01D compressor DASHBOARD
+E01E limiter BRICKWALL LIMIT
+E01F gate NOISE_GATE
+E020 expander DYNAMIC_EXPANDER
+E021 clipper SATURATION_CLIP
+E022 amplifier VOLUME_UP VCA
+E023 transient_shaper TRANSIENT
+E024 de_esser SIBILANCE
+E025 mid_side MS_MATRIX
+E026 lfo PULSE MODULATOR
+E027 envelope LINE_CHART ADSR
+E028 envelope_follower FOLLOWER
+E029 mseg NODE_TREE MOD_ENVELOPE
+E02A mod_matrix PATCH_MATRIX
+E02B sample_and_hold SH_MODULATOR
+E02C ring_mod SWAP FOUR_QUADRANT
+E02D kinetic_modulator SPEED_UP PHYSICS_MOD
+E02E euclidean RECORD_CIRCLE EUCLIDEAN_RHYTHM
+E02F random_gates MAGIC BERNOULLI
+E030 frequency_shifter SHUFFLE BODE_SHIFTER
+E031 turing_machine SHIFT_REGISTER
+E032 keyboard_panner KEY_PAN
+E033 delay ECHO ECHO_DELAY
+E034 bbd_delay DISC ANALOG_DELAY
+E035 reverb SURROUND_SOUND
+E036 shimmer_reverb SPARKLING SHIMMER
+E037 reverse_gate_reverb GATED_REVERB
+E038 chorus ENSEMBLE DETUNE
+E039 flanger TORNADO JET_FLANGER
+E03A phaser LOOP_LEFT PHASE_SHIFTER
+E03B tremolo AM_MOD
+E03C distortion FIRE DRIVE OVERDRIVE
+E03D bitcrusher SAMPLE_REDUCER
+E03E phase_vocoder MICROSCOPE SPECTRAL_VOCODER
+E03F spectral_blur BLUR_OFF DIFFUSION
+E040 pitch_shifter TRANSPOSE
+E041 stereo_widener STEREO_WIDTH
+E042 effect_chain FLASHLIGHT FX_CHAIN
+E043 mixer EQUALIZER CONSOLE
+E044 fader CHANNEL_FADER
+E045 pan BALANCE
+E046 solo SOLO_BUTTON
+E047 mute MUTE_BUTTON
+E048 send AUX_SEND
+E049 return AUX_RETURN
+E04A bus_track GROUP_BUS
+E04B master_track MASTER_BUS
+E04C routing
+E04D sidechain SIDECHAIN_INPUT
+E04E invert_phase PHASE_FLIP
+E04F stereo_output SPEAKER
+E050 jack_quarter_inch PHONE_JACK AUDIO_PLUG
+E051 xlr XLR_CONNECTOR
+E052 midi_din DIN_5
+E053 usb_midi USB_DEVICE
+E054 headphones CANS
+E055 microphone CONDENSER_MIC
+E056 play TRANSPORT_PLAY
+E057 pause TRANSPORT_PAUSE
+E058 stop TRANSPORT_STOP
+E059 record TRANSPORT_RECORD
+E05A rewind FAST_REWIND
+E05B fast_forward FFWD
+E05C skip_back RETURN_TO_ZERO
+E05D skip_forward JUMP_TO_END
+E05E repeat LOOP
+E05F speed BPM TEMPO
+E060 metronome CLICK
+E061 tap_tempo TAP
+E062 punch_in PUNCH_REC_IN
+E063 punch_out PUNCH_REC_OUT
+E064 piano KEYBOARD
+E065 piano_roll MIDI_EDITOR
+E066 step_sequencer PAD_GRID
+E067 note MUSIC_NOTE
+E068 note_double BEAMED_NOTES
+E069 chord TRIAD
+E06A velocity NOTE_VELOCITY
+E06B quantize GRID_ALIGN
+E06C humanize GROOVE
+E06D arpeggiator ARP
+E06E automation ENVELOPE_LANE
+E06F timeline_marker SECTION_MARKER
+E070 arrangement TRACKS_VIEW MULTITRACK
+E071 audio_clip AUDIO_REGION
+E072 tool_pointer SELECT_TOOL
+E073 tool_pencil DRAW_TOOL
+E074 tool_razor SPLIT_TOOL RAZOR
+E075 tool_eraser ERASER
+E076 tool_slip SLIP_TOOL
+E077 tool_glue GLUE_TOOL
+E078 tool_mute MUTE_TOOL
+E079 tool_zoom ZOOM_TOOL
+E07A tool_hand PAN_TOOL
+E07B magnet SNAP
+E07C oscilloscope PULSE_LINE
+E07D level_meter BAR_CHART_2 PEAK_METER
+E07E spectrum_analyzer SPECTRUM FFT
+E07F goniometer VECTORSCOPE STEREO_FIELD
+E080 signal_monitor SEARCH_PROBE
+E081 tuner PITCH_TUNER
+E082 add PLUS
+E083 close CROSS CANCEL
+E084 delete_bin TRASH
+E085 edit PENCIL
+E086 file_copy DUPLICATE
+E087 scissors_cut CUT
+E088 clipboard PASTE
+E089 folder_add NEW_FOLDER
+E08A folder_open DIRECTORY
+E08B save FLOPPY
+E08C project DAW_PROJECT
+E08D export BOUNCE SHARE
+E08E undo HISTORY_BACK
+E08F redo HISTORY_FORWARD
+E090 settings PREFERENCES CONFIG
+E091 cpu DSP_LOAD
+E092 error_warning WARNING
+E093 alert ALERT_OCTAGON
+E094 information INFO
+E095 question HELP
+E096 terminal_box CONSOLE_BOX
+E097 code SCRIPT
+E098 mind_map NODE_GRAPH
+E099 palette COLOR_PICKER
+E09A layout_grid MODULE_RACK
+E09B fullscreen MAXIMIZE
+E09C lock LOCKED
+E09D unlock UNLOCKED
+E09E eye VISIBLE
+E09F eye_off HIDDEN
+E0A0 link CHAIN_LINK
+E0A1 unlink BROKEN_LINK
+E0A2 search FIND
+E0A3 more MORE_VERT
+E0A4 arrow_up UP
+E0A5 arrow_down DOWN
+E0A6 arrow_left LEFT
+E0A7 arrow_right RIGHT
+E0A8 arrow_left_right HORIZONTAL_ARROWS
+E0A9 arrow_up_down VERTICAL_ARROWS
+E0AA chevron_up CHEV_UP
+E0AB chevron_down CHEV_DOWN
+E0AC chevron_left CHEV_LEFT
+E0AD chevron_right CHEV_RIGHT
+E0AE checkbox_blank CHECKBOX_UNCHECKED
+E0AF checkbox_checked CHECKED
+E0B0 checkbox_blank_circle RADIO_BLANK
+E0B1 checkbox_checked_circle RADIO_CHECKED
+E0B2 checkbox_multiple MULTI_SELECT
+E0B3 drag_handle REORDER GRIP
+E0B4 panic ALL_SOUND_OFF
+E0B5 modulation_source
+E0B6 modulation_destination
+E0B7 osc_connection OPEN_SOUND_CONTROL
+E0B8 osc_connection_off
+E0B9 close_circle
+E0BA signal_source
+E0BB signal_sink
+E0BC external_link
+E0BD project_new NEW_PROJECT
+E0BE patch_new NEW_PATCH
+E0BF patch_presets PRESET_BROWSER
+E0C0 audio_analyze ANALYZE_AUDIO
+E0C1 history RECENT
+E0C2 home
+E0C3 pin
+E0C4 pin_active
+E0C5 unpin
+E0C6 refresh RELOAD
+E0C7 mcp_connection
+E0C8 mcp_connection_off
+E0C9 power
+E0CA effect_active
+E0CB effect_bypass BYPASS
+E0CC synth_module
+E0CD convolver CONVOLUTION
+E0CE modal_resonator
+E0CF body_resonance
+E0D0 subtract MINUS
+E0D1 zoom_in
+E0D2 zoom_out
+E0D3 waveshaper
+E0D4 ensemble_chorus
+E0D5 control_script
+E0D6 audio_script
+E0D7 mod_graph
+E0D8 effects FX
+E0D9 utility
+E0DA sequencer
+E0DB check_circle SUCCESS
+E0DC download
+E0DD upload
+E0DE caret_down
+E0DF solo_active
+E0E0 audio_audible
+E0E1 routing_internal
+E0E2 sample_import
+E0E3 input_monitor
+E0E4 input_monitor_off
+E0E5 midi_connection
+E0E6 dot
+E0E7 mute_active
+E0E8 audio_muted VOLUME_MUTE SPEAKER_OFF
+E0E9 record_arm ARM_TRACK REC_ARM
+E0EA mono MONO_CHANNEL
+E0EB stereo STEREO_CHANNEL
+E0EC fullscreen_exit MINIMIZE EXIT_FULLSCREEN
+E0ED caret_up
+E0EE caret_left
+E0EF caret_right
+E0F0 check CHECKMARK OK
+E0F1 more_horizontal MORE_HORIZ ELLIPSIS
+E0F2 portamento GLIDE SLEW
+E0F3 unison VOICE_STACK DETUNE_VOICES
+E0F4 legato SLUR
+E0F5 wave_saw_down RAMP_DOWN SAW_DOWN
+E0F6 wave_supersaw SUPERSAW
+E0F7 wavefolder WAVE_FOLD FOLD
+E0F8 freeze AUDIO_FREEZE TRACK_FREEZE
+E0F9 filter_low_shelf LOW_SHELF
+E0FA filter_high_shelf HIGH_SHELF
+E0FB tempo_sync BPM_SYNC NOTE_SYNC
+E0FC retrigger KEY_SYNC PHASE_RESET
+E0FD keytrack KEY_TRACK KEYBOARD_TRACK
+E0FE macro MACRO_KNOB
+E0FF vibrato FM_VIBRATO PITCH_MOD
+E100 tape TAPE_DELAY TAPE_SATURATION
+E101 wet_dry MIX_BLEND DRY_WET
+E102 fade_in CLIP_FADE_IN
+E103 fade_out CLIP_FADE_OUT
+E104 crossfade XFADE
+E105 reverse_audio REVERSE REVERSE_CLIP
+E106 time_stretch WARP STRETCH
+E107 normalize NORMALIZE_AUDIO
+E108 star FAVORITE
+E109 star_active FAVORITE_ACTIVE
+E10A ab_compare COMPARE
+E10B sidebar_left PANEL_LEFT
+E10C sidebar_right PANEL_RIGHT
+E10D panel_bottom DOCK_BOTTOM
+E10E vector_mixer XY_MIXER
+E10F la_synth LINEAR_ARITHMETIC
+E110 pitch_tracker PITCH_FOLLOWER
+E111 drift_generator DRIFT
+E112 chaotic_osc ATTRACTOR
+E113 formant_filter VOWEL_FILTER
+E114 fooglers
+E115 beat_detector ONSET_DETECTOR
+E116 pad_synth PADSYNTH
+E117 am_formant
+E118 tilt_eq FILTER_TILT
+E119 univibe OPTICAL_VIBE
+E11A crossover_splitter CROSSOVER
+E11B vocoder CHANNEL_VOCODER
+E11C voice_synth SPEECH_SYNTH
+E11D vocal_tract ARTICULATORY
+E11E fof FOF_SYNTH
+E11F sid_oscillator SID_CHIP CHIPTUNE
+E120 spatial_panner BINAURAL_PANNER PANNER_3D
+E121 granular_fx GRANULATOR
+E122 tracker TRACKER_VIEW
+E123 pattern MUSICAL_PATTERN
+E124 pattern_chain SONG_CHAIN
+E125 note_fx MIDI_FX
+E126 overdub RECORD_OVERDUB
+E127 record_replace OVERWRITE_RECORD
+E128 count_in PRE_ROLL
+E129 follow_playhead AUTO_SCROLL
+E12A previous_phrase PREV_PHRASE
+E12B next_phrase
+E12C loop_start LOOP_IN
+E12D loop_end LOOP_OUT
+E12E swing SHUFFLE_GROOVE
+E12F probability CHANCE NOTE_PROBABILITY
+E130 scale_snap SCALE_LOCK KEY_SCALE
+E131 pitch_bend BEND_WHEEL
+E132 mod_wheel MODULATION_WHEEL
+E133 aftertouch CHANNEL_PRESSURE KEY_PRESSURE
+E134 patch_cable
+E135 cable_add ADD_CABLE
+E136 cable_remove REMOVE_CABLE
+E137 feedback FEEDBACK_LOOP
+E138 attenuverter BIPOLAR_GAIN
+E139 cv CONTROL_VOLTAGE
+E13A trigger TRIG_PULSE
+E13B clock_divider CLK_DIV
+E13C fm FREQ_MOD
+E13D am AMP_MOD
+E13E pwm PULSE_WIDTH_MOD
+E13F phase_modulation PM_SYNTH
+E140 osc_sync_soft SOFT_SYNC
+E141 wave_morph MORPH_WAVE
+E142 polyphony POLY_MODE
+E143 monophony MONO_MODE
+E144 slice SLICE_AUDIO
+E145 slice_marker TRANSIENT_MARKER
+E146 zero_crossing ZERO_SNAP
+E147 loop_ping_pong PING_PONG_LOOP
+E148 one_shot PLAY_ONCE
+E149 sample_trim TRIM_CLIP
+E14A root_note BASE_KEY
+E14B ratchet STEP_RATCHET
+E14C tie NOTE_TIE
+E14D rest NOTE_REST SILENCE_STEP
+E14E triplet TRIPLET_GRID
+E14F dotted_note DOTTED_GRID
+E150 ghost_notes GHOST_NOTE
+E151 micro_timing NUDGE_TIMING
+E152 drum_roll FLAM DRUMSTICKS
+E153 pre_fader PRE_SEND
+E154 post_fader POST_SEND
+E155 gain PREAMP TRIM_GAIN
+E156 clipping OVERLOAD PEAK_CLIP
+E157 solo_safe
+E158 cue PFL CUE_BUS
+E159 direct_out CHANNEL_OUT
+E15A spectrogram WATERFALL
+E15B lufs LOUDNESS
+E15C true_peak INTERSAMPLE_PEAK
+E15D correlation PHASE_CORRELATION
+E15E phase_scope LISSAJOUS
+E15F dc_offset DC_BIAS
+E160 midi_learn MIDI_MAP
+E161 midi_cc CONTROL_CHANGE
+E162 midi_channel MIDI_CH
+E163 mpe POLY_EXPRESSION
+E164 midi_clock CLOCK_SYNC
+E165 sustain_pedal DAMPER_PEDAL
+E166 microtuning SCALA_TUNING TUNING_FORK
+E167 save_as
+E168 revert REVERT_FILE
+E169 snapshot STATE_SNAPSHOT CAMERA
+E16A preset_previous PREV_PRESET
+E16B preset_next NEXT_PRESET
+E16C randomize RANDOMIZE_PATCH
+E16D reset_default INIT_PATCH DEFAULT_VALUE
+E16E missing_sample OFFLINE_SAMPLE
+E16F latency AUDIO_LATENCY
+E170 buffer_size AUDIO_BUFFER
+E171 xrun BUFFER_UNDERRUN DROPOUT
+E172 oversampling UPSAMPLE
+E173 sample_rate SAMPLING_RATE KHZ
+E174 voice_count ACTIVE_VOICES
+E175 commodore C64 CHICKEN_LIPS
+E176 amiga AMIGA_CHECK AMIGA_V
+E177 play_pause TOGGLE_PLAYBACK
+E178 clip_launch LAUNCH_CLIP
+E179 clip_stop STOP_CLIP
+E17A loop_record RECORD_LOOP
+E17B track_add ADD_TRACK
+E17C track_remove REMOVE_TRACK
+E17D midi_clip MIDI_REGION
+E17E automation_read READ_AUTOMATION
+E17F automation_write WRITE_AUTOMATION
+E180 midi_in MIDI_INPUT
+E181 midi_out MIDI_OUTPUT
+E182 loop_forward FORWARD_LOOP
+E183 loop_reverse REVERSE_LOOP
+E184 dual_mono DUAL_MONO_CHANNELS
+E185 stereo_swap SWAP_CHANNELS
+E186 stem_export EXPORT_STEMS
+E187 filter_allpass ALL_PASS ALLPASS
+E188 rectifier FULL_WAVE_RECTIFIER
+E189 multiband_compressor MULTIBAND_COMPRESSION
+E18A sharp ACCIDENTAL_SHARP
+E18B flat ACCIDENTAL_FLAT
+E18C natural ACCIDENTAL_NATURAL
+E18D octave_up OCTAVE_HIGHER
+E18E octave_down OCTAVE_LOWER
+E18F time_signature METER_SIGNATURE

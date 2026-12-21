@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="302" viewBox="0 0 760 302" font-family="sans-serif" fill="#eff5ff">
+  <title>Examples of legible and ambiguous icon geometry</title>
+  <desc>Aligned and offset arrowheads, open and closed ring counters, and a proportional and a stretched Amiga mark.</desc>
+  <rect width="760" height="302" rx="14" fill="#161e2d"/>
+  <g stroke="#354256" fill="none">
+    <path d="M22 51H738M22 130H738M22 209H738"/>
+  </g>
+  <g font-size="16" font-weight="bold">
+    <text x="24" y="33">Design check</text>
+    <text x="253" y="33" fill="#7fe7cc">Pass</text>
+    <text x="510" y="33" fill="#ffb5a3">Revise</text>
+  </g>
+  <g font-size="16">
+    <text x="24" y="96">Arrow alignment</text>
+    <text x="24" y="175">Ring opening</text>
+    <text x="24" y="254">Logo proportions</text>
+  </g>
+  <g fill="none" stroke="#eff5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M246 90H294M277 73L294 90L277 107"/>
+    <path d="M504 99H542M535 73L552 90L535 107"/>
+  </g>
+  <circle cx="270" cy="169" r="20" fill="none" stroke="#eff5ff" stroke-width="10"/>
+  <circle cx="528" cy="169" r="25"/>
+  <path id="check" transform="translate(240 218) scale(2.5)" d="M1 15.3H3.5L6.25 19.9L17 2H19.5L7.5 22H5ZM8.5 22L20.5 2H23L11 22ZM4.5 15.3H7L7.5 16.15L6.25 18.25Z"/>
+  <use href="#check" transform="translate(393 0) scale(.5 1)"/>
+  <g font-size="15" fill="#c6d1de">
+    <text x="317" y="96">Shared axis</text><text x="575" y="96">Offset shaft</text>
+    <text x="317" y="175">Clear opening</text><text x="575" y="175">Lost opening</text>
+    <text x="317" y="254">Uniform scaling</text><text x="575" y="254">Compressed width</text>
+  </g>
+</svg>

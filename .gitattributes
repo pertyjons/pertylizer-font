@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ttf binary
+assets/icons/src/*.svg linguist-generated=true
+catalogue.html linguist-generated=true
+assets/sample.svg linguist-generated=true

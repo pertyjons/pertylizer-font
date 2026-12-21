@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pertylizer Font · Icon catalogue</title>
+<style>
+@font-face { font-family: PertylizerFont; src: url(data:font/ttf;base64,__FONT_BASE64__) format('truetype'); }
+* { box-sizing: border-box; }
+:root { color-scheme: dark; --bg:#15191f; --card:#222832; --text:#e6edf3; --muted:#aebac9; --border:#424c59; --accent:#83bcff; --grid:rgba(139,169,206,.15); }
+body.light { color-scheme:light; --bg:#f1f4f8; --card:#fff; --text:#202b38; --muted:#516174; --border:#b5c1cf; --accent:#165db2; --grid:rgba(50,80,110,.14); }
+body { margin:0; padding:24px; background:var(--bg); color:var(--text); font:14px/1.5 system-ui,sans-serif; }
+nav { display:flex; flex-wrap:wrap; gap:8px 18px; margin:12px 0 20px; }
+a { color:var(--accent); text-underline-offset:3px; }
+header, main { max-width:1440px; margin:auto; }
+h1 { font-size:26px; margin:0 0 4px; } p { color:var(--muted); margin:0 0 18px; }
+.controls { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; margin:16px 0; }
+select, label, input { min-width:0; max-width:100%; }
+label { display:flex; align-items:center; gap:8px; } input,select,button { font:inherit; }
+input[type=search],select,.theme { border:1px solid var(--border); background:var(--card); color:var(--text); border-radius:6px; padding:7px 10px; }
+input[type=search] { width:260px; } button { cursor:pointer; } :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+#count { color:var(--accent); font:14px ui-monospace,monospace; white-space:nowrap; } main { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:12px; }
+.card { min-width:0; text-align:left; padding:14px; border:1px solid var(--border); border-radius:8px; color:var(--text); background:var(--card); }
+.card:hover { border-color:var(--accent); } .card:hover .large { color:var(--accent); } .name { display:block; font-size:13px; font-weight:650; overflow-wrap:anywhere; }
+.description { display:block; min-height:36px; font-size:11px; color:var(--muted); margin-top:10px; }
+.meta { display:block; font:10px/1.5 ui-monospace,monospace; color:var(--muted); margin-top:6px; }
+.large { display:flex; justify-content:space-around; margin:12px 0; gap:8px; }
+.sample { display:flex; flex-direction:column; align-items:center; gap:4px; }
+.caption { font:10px/1.4 system-ui,sans-serif; color:var(--muted); }
+.box { display:flex; align-items:center; justify-content:center; width:var(--size); height:var(--size); }
+.box svg { display:block; width:100%; height:100%; overflow:visible; }
+.glyph { font-family:PertylizerFont; font-size:var(--size); line-height:1; font-weight:normal; font-style:normal; }
+.sizes { display:flex; justify-content:space-between; align-items:flex-end; gap:8px; border-top:1px solid var(--border); padding-top:10px; }
+.sizes .pair { display:flex; gap:5px; }
+body.grid .box { background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px); background-size:calc(var(--size)/6) calc(var(--size)/6); outline:1px solid var(--border); }
+body[data-mode=svg] .ttf,body[data-mode=ttf] .svg { display:none; }
+dialog { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:12px; }
+dialog::backdrop { background:#0008; }
+#character { width:3em; font:32px PertylizerFont; text-align:center; }
+#toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--text); color:var(--bg); padding:10px 18px; border-radius:6px; max-width:90vw; }
+#empty { display:none; } @media(max-width:500px) { body { padding:12px; } main { grid-template-columns:minmax(0,1fr); } .sizes { gap:3px; } .sizes .pair { gap:2px; } .card { padding:10px; } }
+</style>
+</head>
+<body data-mode="compare">
+<header>
+<h1>Pertylizer Font <span id="count" aria-live="polite"></span></h1>
+<p>Icons for audio workstations, synthesizers and plug-ins. Click any icon to copy its character.</p>
+<nav aria-label="Project links">
+  <a href="https://github.com/pertyjons/pertylizer-font/releases/latest/download/pertylizer-font.ttf">Download TTF</a>
+  <a href="https://github.com/pertyjons/pertylizer-font/releases/latest/download/pertylizer-font-svg.zip">Download SVGs</a>
+  <a href="https://github.com/pertyjons/pertylizer-font">GitHub</a>
+  <a href="https://github.com/pertyjons/pertylizer-font#license">License and credits</a>
+</nav>
+<div class="controls">
+<label>Search <input type="search" id="search" placeholder="Name, alias or codepoint…"></label>
+<label>Category <select id="category"><option value="">All</option></select></label>
+<label>View <select id="mode"><option value="compare">SVG + TTF</option><option value="svg">SVG</option><option value="ttf">TTF</option></select></label>
+<label>Size <input id="size" type="range" min="16" max="64" value="32"><output id="size-value">32 px</output></label>
+<button class="theme" type="button" id="theme">Light theme</button>
+<label><input type="checkbox" id="grid">Show grid</label>
+</div>
+<p class="caption">Each pair shows SVG on the left and TTF on the right. Sizes are in CSS pixels.</p>
+<p id="empty" role="status">No matching icons.</p>
+</header>
+<main id="catalog" aria-label="Icon catalogue"></main>
+<dialog id="manual" aria-labelledby="copy-label">
+  <form method="dialog">
+    <p id="copy-label"></p>
+    <input id="character" readonly aria-label="Icon character">
+    <button class="theme">Close</button>
+  </form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+const icons = __ICONS_JSON__;
+const catalog = document.querySelector('#catalog');
+const category = document.querySelector('#category');
+const categories = [...new Set(icons.map(i => i.category))];
+for (const name of categories) {
+  const option = document.createElement('option'); option.value = name; option.textContent = name; category.append(option);
+}
+function box(icon, type, size) {
+  const box = document.createElement('span'); box.className = `box ${type}`; box.style.setProperty('--size', `${size}px`); box.setAttribute('aria-hidden', 'true');
+  if (type === 'svg') box.innerHTML = `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" fill-rule="nonzero" d="${icon.svg_path}"/></svg>`;
+  else { const glyph = document.createElement('span'); glyph.className = 'glyph'; glyph.textContent = String.fromCodePoint(icon.codepoint); box.append(glyph); }
+  return box;
+}
+let toastTimer;
+async function copy(icon) {
+  const text = String.fromCodePoint(icon.codepoint);
+  const toast = document.querySelector('#toast');
+  try { await navigator.clipboard.writeText(text); toast.textContent = `Copied U+${icon.unicode_hex}`; }
+  catch (_) {
+    toast.hidden = true;
+    const field = document.querySelector('#character');
+    field.value = text;
+    document.querySelector('#copy-label').textContent = `Copy the selected character for ${icon.name} (U+${icon.unicode_hex}).`;
+    document.querySelector('#manual').showModal();
+    field.focus();
+    field.select();
+    return;
+  }
+  toast.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.hidden = true, 3500);
+}
+for (const icon of icons) {
+  const card = document.createElement('button'); card.type = 'button'; card.className = 'card';
+  card.dataset.category = icon.category;
+  card.dataset.search = [icon.name, icon.name.replaceAll('_',' '), icon.unicode_hex, "U+" + icon.unicode_hex, icon.description, icon.category, ...icon.aliases].join(' ').toLowerCase();
+  card.setAttribute('aria-label', `Copy ${icon.name} U+${icon.unicode_hex}. ${icon.description}`);
+  const name = document.createElement('span'); name.className = 'name'; name.textContent = icon.name; card.append(name);
+  const large = document.createElement('span'); large.className = 'large';
+  for (const type of ['svg','ttf']) {
+    const sample = document.createElement('span'); sample.className = `sample ${type}`;
+    sample.append(box(icon,type,32));
+    const caption = document.createElement('span'); caption.className = 'caption'; caption.textContent = type.toUpperCase(); sample.append(caption); large.append(sample);
+  }
+  card.append(large);
+  const sizes = document.createElement('span'); sizes.className = 'sizes';
+  for (const size of [16,20,24,32]) {
+    const sample = document.createElement('span'); sample.className = 'sample';
+    const pair = document.createElement('span'); pair.className = 'pair'; pair.append(box(icon,'svg',size),box(icon,'ttf',size)); sample.append(pair);
+    const caption = document.createElement('span'); caption.className = 'caption'; caption.textContent = size; sample.append(caption); sizes.append(sample);
+  }
+  card.append(sizes);
+  const description = document.createElement('span'); description.className = 'description'; description.textContent = icon.description; card.append(description);
+  const meta = document.createElement('span'); meta.className = 'meta'; meta.textContent = `U+${icon.unicode_hex}`; card.append(meta);
+  card.addEventListener('click', () => copy(icon)); catalog.append(card);
+}
+function filter() {
+  const query = document.querySelector('#search').value.trim().toLowerCase(); let count = 0;
+  for (const card of catalog.children) {
+    card.hidden = !card.dataset.search.includes(query) || (category.value && card.dataset.category !== category.value);
+    if (!card.hidden) count++;
+  }
+  document.querySelector('#count').textContent = `${count} / ${icons.length}`;
+  document.querySelector('#empty').style.display = count ? 'none' : 'block';
+}
+document.querySelector('#search').addEventListener('input',filter); category.addEventListener('change',filter);
+document.querySelector('#mode').addEventListener('change',e => document.body.dataset.mode = e.target.value);
+document.querySelector('#size').addEventListener('input',e => {
+  document.querySelector('#size-value').textContent = `${e.target.value} px`;
+  document.querySelectorAll('.large .box').forEach(box => box.style.setProperty('--size',`${e.target.value}px`));
+});
+const theme = document.querySelector('#theme');
+function setLight(light) {
+  document.body.classList.toggle('light',light);
+  theme.textContent = light ? 'Dark theme' : 'Light theme';
+}
+setLight(matchMedia('(prefers-color-scheme: light)').matches);
+theme.addEventListener('click', () => setLight(!document.body.classList.contains('light')));
+document.querySelector('#grid').addEventListener('change',e => document.body.classList.toggle('grid',e.target.checked));
+filter();
+</script>
+</body>
+</html>

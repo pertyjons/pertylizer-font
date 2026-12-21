@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+.ruff_cache/
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+
+/dist/
+/_site/
