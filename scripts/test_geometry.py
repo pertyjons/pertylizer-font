@@ -1,8 +1,17 @@
 """Regression checks for the topology and DAW semantics."""
 
+import math
 import unittest
 
-from geometry import circle, rect, ring, subtract, union
+from geometry import (
+    circle,
+    rect,
+    ring,
+    sample_curve_ribbon,
+    stroke,
+    subtract,
+    union,
+)
 from icon_definitions import CODEPOINTS, ICONS, validate_registry
 from verify_font import render, similar_pairs
 
@@ -106,11 +115,56 @@ class GeometryRegressionTests(unittest.TestCase):
                 self.assertFalse(b.contains(first_tip))
 
     def test_quantize_arrows_point_toward_grid_lines(self):
-        arrows = ICONS_BY_NAME["quantize"]["shape"]
-        self.assertTrue(arrows.contains((10, 4.5)))
-        self.assertFalse(arrows.contains((14, 4.5)))
-        self.assertTrue(arrows.contains((14, 19.5)))
-        self.assertFalse(arrows.contains((10, 19.5)))
+        quantize = ICONS_BY_NAME["quantize"]["shape"]
+        self.assertTrue(quantize.contains((8.4, 5)))
+        self.assertFalse(quantize.contains((15.6, 5)))
+        self.assertTrue(quantize.contains((15.6, 19)))
+        self.assertFalse(quantize.contains((8.4, 19)))
+        # Each block sits closer to the line that its arrow points toward.
+        self.assertTrue(quantize.contains((9.8, 7.5)))
+        self.assertFalse(quantize.contains((13.3, 7.5)))
+        self.assertTrue(quantize.contains((14.2, 16.5)))
+        self.assertFalse(quantize.contains((10.7, 16.5)))
+
+    def test_stroked_arcs_stay_round(self):
+        # Expanding strokes at canvas scale left this arc up to 0.24 units off.
+        arc = stroke("M4 12A8 8 0 1 1 12 20", 2)
+        for degrees in range(5, 266, 5):
+            angle = math.radians(180 + degrees)
+            for radius, inside in ((6.97, 0), (7.03, 1), (8.97, 1), (9.03, 0)):
+                point = (12 + radius * math.cos(angle), 12 + radius * math.sin(angle))
+                with self.subTest(degrees=degrees, radius=radius):
+                    self.assertEqual(arc.contains(point), bool(inside))
+
+    def test_curve_ribbons_have_smooth_peaks(self):
+        # A coarse sample count must still follow the function between samples.
+        ribbon = sample_curve_ribbon(lambda x: 12 - 5 * math.sin(x / 3), 3, 21, 12, 2)
+        for i in range(181):
+            x = 3 + i / 10
+            self.assertTrue(ribbon.contains((x, 12 - 5 * math.sin(x / 3))))
+        peak = 4.5 * math.pi / 3
+        self.assertTrue(ribbon.contains((peak, 6.03)))
+        self.assertFalse(ribbon.contains((peak, 5.97)))
+
+    def test_curve_ribbons_stay_inside_the_function_domain(self):
+        ribbon = sample_curve_ribbon(math.sqrt, 0, 16, 32, 1)
+        self.assertTrue(ribbon.contains((9, 3)))
+        self.assertGreater(ribbon.bounds[1], -0.6)
+
+    def test_note_stems_end_flush_with_their_heads(self):
+        for name, x, y in (
+            ("note", 12, 17),
+            ("note_double", 9.5, 18),
+            ("note_double", 20.5, 16),
+            ("dotted_note", 11.7, 16.5),
+            ("legato", 9.15, 17.5),
+            ("ghost_notes", 9.35, 16.5),
+        ):
+            with self.subTest(name=name):
+                icon = ICONS_BY_NAME[name]["shape"]
+                self.assertTrue(icon.contains((x - 0.1, y - 0.1)))
+                self.assertFalse(icon.contains((x + 0.05, y - 0.1)))
+                self.assertTrue(icon.contains((x - 0.1, y + 0.3)))
 
     def test_magnifier_is_connected_and_crossing_marker_stays_open(self):
         for size in (16, 20, 24, 32, 96):
@@ -199,8 +253,6 @@ class GeometryRegressionTests(unittest.TestCase):
             self.assertLessEqual(value, 23)
 
     def test_euclidean_has_eight_steps_and_three_large_hits(self):
-        import math
-
         rhythm = ICONS_BY_NAME["euclidean"]["shape"]
         for i in range(8):
             point = (
@@ -289,7 +341,8 @@ class GeometryRegressionTests(unittest.TestCase):
         # True peak arches clearly above its 0 dBFS ceiling rail.
         true_peak = ICONS_BY_NAME["true_peak"]["shape"]
         self.assertTrue(true_peak.contains((12, 4)))
-        self.assertTrue(true_peak.contains((4, 10.8)))
+        self.assertTrue(true_peak.contains((4, 8)))
+        self.assertFalse(true_peak.contains((12, 8)))
 
         # Voice count keeps its open idle voice slot uncollapsed at 16 px.
         voice_px = render(ICONS_BY_NAME["voice_count"]["shape"].draw, 16)

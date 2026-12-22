@@ -13,6 +13,7 @@ from pathlib import Path
 
 from geometry import (
     circle,
+    ellipse,
     line_h,
     line_segment,
     line_v,
@@ -214,13 +215,11 @@ ICONS = [
         "category": "Synthesis & Generators",
         "aliases": ["FM_SYNTH"],
         "description": "FM modulator feeding a carrier through a downward signal arrow",
-        "shape": (
-            union(
-                stroke_rect(2, 2, 8, 8, 2, 1),
-                stroke_rect(14, 14, 8, 8, 2, 1),
-                stroke("M10 6H18V11", 2),
-                shape("M15 9L18 12L21 9Z"),
-            )
+        "shape": union(
+            stroke_rect(2, 2, 8, 8, 2, 1),
+            stroke_rect(14, 14, 8, 8, 2, 1),
+            stroke("M10 6H18V9", 2),
+            shape("M15 9L18 12L21 9Z"),
         ),
     },
     {
@@ -446,14 +445,12 @@ ICONS = [
         "category": "Dynamics & Level Shaping",
         "aliases": ["DASHBOARD"],
         "description": "Compression transfer curve and downward gain-reduction arrow",
-        "shape": (
-            union(
-                polyline([(3, 19), (11, 11), (21, 8)], 2),
-                circle(11, 11, 2.2),
-                stroke("M16 2.5V6", 1.8),
-                shape("M13.5 4.5L16 7L18.5 4.5Z"),
-                rect(2, 21, 20, 1.8),
-            )
+        "shape": union(
+            polyline([(3, 19), (11, 11), (21, 8)], 2),
+            circle(11, 11, 2.2),
+            stroke("M16 2.5V4.5", 1.8),
+            shape("M13.5 4.5L16 7L18.5 4.5Z"),
+            rect(2, 21, 20, 1.8),
         ),
     },
     {
@@ -670,14 +667,11 @@ ICONS = [
         "name": "kinetic_modulator",
         "category": "Modulation & Logic",
         "aliases": ["SPEED_UP", "PHYSICS_MOD"],
-        "description": "Kinetic physics bounce ball with velocity streaks",
-        "shape": (
-            union(
-                circle(12, 7, 4.0),
-                rect(8, 13, 8, 2),
-                rect(9.5, 16.5, 5, 2),
-                rect(11, 20, 2, 2),
-            )
+        "description": "Ball bouncing along a decaying path above the floor",
+        "shape": union(
+            stroke("M3 4Q7 7 8 17Q10.5 7.5 14.5 8.5"),
+            circle(17.5, 10.5, 3.5),
+            line_h(2, 20, 20),
         ),
     },
     {
@@ -733,11 +727,9 @@ ICONS = [
         "category": "Modulation & Logic",
         "aliases": ["SHIFT_REGISTER"],
         "description": "Three-cell shift register with a feedback loop",
-        "shape": (
-            union(
-                *(stroke_rect(x, 11, 6, 9, 1.5, 1) for x in (2, 9, 16)),
-                stroke("M5 7V4h14v3M2.5 5l2.5 2.5L7.5 5", 1.8),
-            )
+        "shape": union(
+            *(stroke_rect(x, 12, 6, 9, 1.5, 1) for x in (2, 9, 16)),
+            stroke("M5 8.5V3H19V7.5M3 6.5L5 8.5L7 6.5", 1.8),
         ),
     },
     {
@@ -1455,12 +1447,10 @@ ICONS = [
         "category": "Arrangement & Piano Roll",
         "aliases": ["MUSIC_NOTE"],
         "description": "Eighth note",
-        "shape": (
-            union(
-                circle(8, 17, 3.5),
-                line_v(11, 4, 13, 2.0),
-                shape("M11 4c3.5 0 6 1.8 6 5v1c-2-.6-3.8-.8-6-1.2V4z"),
-            )
+        "shape": union(
+            circle(8.5, 17, 3.5),
+            line_v(11, 4, 13, 2.0),
+            shape("M11 4c3.5 0 6 1.8 6 5v1c-2-.6-3.8-.8-6-1.2V4z"),
         ),
     },
     {
@@ -1468,14 +1458,12 @@ ICONS = [
         "category": "Arrangement & Piano Roll",
         "aliases": ["BEAMED_NOTES"],
         "description": "Two beamed eighth notes",
-        "shape": (
-            union(
-                circle(6, 18, 3),
-                circle(17, 16, 3),
-                line_v(8.5, 6, 12),
-                line_v(19.5, 4, 12),
-                polyline([(8.5, 6), (19.5, 4)], 2.5, False),
-            )
+        "shape": union(
+            circle(6.5, 18, 3),
+            circle(17.5, 16, 3),
+            line_v(8.5, 6, 12),
+            line_v(19.5, 4, 12),
+            shape("M7.5 4.9L20.5 2.6V5.1L7.5 7.4Z"),
         ),
     },
     {
@@ -1484,11 +1472,8 @@ ICONS = [
         "aliases": ["TRIAD"],
         "description": "Three stacked noteheads sharing a single stem",
         "shape": union(
-            line_v(14.5, 2, 17.5, 1.9),
-            *(
-                rotate(rect(8.5, y - 1.95, 6.6, 3.9, 1.95), -14, 11.8, y)
-                for y in (8, 13.7, 19.4)
-            ),
+            line_v(15.1, 2, 16.9, 1.9),
+            *(rotate(ellipse(12, y, 4.2, 1.9), -14, 12, y) for y in (9, 14.4, 19.8)),
         ),
     },
     {
@@ -1514,13 +1499,15 @@ ICONS = [
         "name": "quantize",
         "category": "Arrangement & Piano Roll",
         "aliases": ["GRID_ALIGN"],
-        "description": "Opposing timing arrows snapping to the nearest grid lines",
+        "description": "Two off-grid note blocks pulled by arrows to the nearest grid lines",
         "shape": union(
             line_v(3, 3, 18, 1.8),
             line_v(21, 3, 18, 1.8),
             stroke(
-                "M17 7.5H7M10 4.5L7 7.5L10 10.5M7 16.5H17M14 13.5L17 16.5L14 19.5", 2
+                "M5.9 7.5H10M8.4 5L5.9 7.5L8.4 10M14 16.5H18.1M15.6 14L18.1 16.5L15.6 19"
             ),
+            rect(9.6, 5.25, 3.5, 4.5, 0.6),
+            rect(10.9, 14.25, 3.5, 4.5, 0.6),
         ),
     },
     {
@@ -1528,21 +1515,19 @@ ICONS = [
         "category": "Arrangement & Piano Roll",
         "aliases": ["GROOVE"],
         "description": "Groove humanize loose timing micro-variations",
-        "shape": (
-            union(
-                circle(6, 7, 2.2),
-                circle(13, 5, 2.2),
-                circle(19, 8, 2.2),
-                circle(8, 16, 2.2),
-                circle(16, 15, 2.2),
-                sample_curve_ribbon(
-                    lambda x: 11 - 1.5 * math.sin((x - 4) / 16 * 2 * math.pi),
-                    4,
-                    20,
-                    24,
-                    1.8,
-                ),
-            )
+        "shape": union(
+            circle(6, 8.5, 2.2),
+            circle(13, 6.5, 2.2),
+            circle(19, 9.5, 2.2),
+            circle(8, 17.5, 2.2),
+            circle(16, 16.5, 2.2),
+            sample_curve_ribbon(
+                lambda x: 12.5 - 1.5 * math.sin((x - 4) / 16 * 2 * math.pi),
+                4,
+                20,
+                24,
+                1.8,
+            ),
         ),
     },
     {
@@ -1776,14 +1761,10 @@ ICONS = [
         "name": "goniometer",
         "category": "Meters & Visualizers",
         "aliases": ["VECTORSCOPE", "STEREO_FIELD"],
-        "description": "Stereo vectorscope with diagonal axes and an upright phase cloud",
+        "description": "Diamond stereo vectorscope with an upright phase cloud",
         "shape": union(
-            ring(12, 12, 10, 1.8),
-            stroke(
-                "M5.6 5.6L8.2 8.2M18.4 5.6L15.8 8.2M5.6 18.4L8.2 15.8M18.4 18.4L15.8 15.8",
-                1.6,
-            ),
-            shape("M12 5Q17.5 12 12 19Q6.5 12 12 5Z"),
+            stroke("M12 2.5L21.5 12L12 21.5L2.5 12Z", 1.9),
+            ellipse(12, 12, 2.4, 5.6),
         ),
     },
     {
@@ -1822,16 +1803,14 @@ ICONS = [
         "category": "Application & GUI",
         "aliases": ["PLUS"],
         "description": "Add new track, module or file",
-        "shape": union(line_h(4, 12, 16, 2.0), line_v(12, 4, 16, 2.0)),
+        "shape": stroke("M5 12H19M12 5V19", 2.0625),
     },
     {
         "name": "close",
         "category": "Application & GUI",
         "aliases": ["CROSS", "CANCEL"],
         "description": "Close window, pane or dialog",
-        "shape": shape(
-            "M6.4 5L5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12 19 6.4 17.6 5 12 10.6z"
-        ),
+        "shape": stroke("M6 6L18 18M6 18L18 6", 2),
     },
     {
         "name": "delete_bin",
@@ -1938,11 +1917,12 @@ ICONS = [
         "name": "project",
         "category": "Application & GUI",
         "aliases": ["DAW_PROJECT"],
-        "description": "DAW project document with track rows and a clear folded corner",
+        "description": "DAW project document with a waveform and a clear folded corner",
         "shape": union(
             stroke("M4 21V3h10l6 6v12H4ZM14 3v6h6", 2),
-            line_h(7.5, 12.5, 9, 1.8),
-            line_h(7.5, 16.5, 6.5, 1.8),
+            line_v(8.5, 13, 4),
+            line_v(12, 11.5, 7),
+            line_v(15.5, 12.5, 5),
         ),
     },
     {
@@ -2452,9 +2432,9 @@ ICONS = [
         "name": "project_new",
         "category": "Application & GUI",
         "aliases": ["NEW_PROJECT"],
-        "description": "New multitrack project document with a folded corner and plus badge",
+        "description": "New project document with waveform bars, a folded corner and plus badge",
         "shape": union(
-            stroke("M11 21H4V3h9l6 6v2M13 3v6h6M7 13h4M7 17h3", 2),
+            stroke("M11 21H4V3h9l6 6v2M13 3v6h6M7.5 13.5V17M11.5 11.5V15", 2),
             status_mark(18, 18, "new"),
         ),
     },
@@ -2639,9 +2619,9 @@ ICONS = [
         "category": "Navigation & Checkboxes",
         "aliases": ["MINUS"],
         "description": "Minus sign for subtraction or collapsing a group",
-        # Align this sparse glyph to the font grid so rounding does not
-        # change a large fraction of its ink at small display sizes.
-        "shape": rect(4.125, 11.015625, 15.75, 1.96875),
+        # 88 font units keep the edges on the font grid, so rounding does not
+        # change a large fraction of this sparse glyph at small display sizes.
+        "shape": stroke("M5 12H19", 2.0625),
     },
     {
         "name": "zoom_in",
@@ -2819,7 +2799,8 @@ ICONS = [
         "aliases": [],
         "description": "Input monitoring disabled with empty headphone cups and a central minus",
         "shape": union(
-            stroke("M4 15V10a8 8 0 0 1 16 0v5", 2),
+            # Flat ends stop inside the cup walls and leave the openings clear.
+            stroke("M4 13.75V10a8 8 0 0 1 16 0v3.75", 2, False),
             stroke_rect(2, 13, 5, 8, 1.5, 1),
             stroke_rect(17, 13, 5, 8, 1.5, 1),
             line_h(9, 12, 6, 1.8),
@@ -2883,8 +2864,12 @@ ICONS = [
         "name": "mono",
         "category": "Mixer & Routing",
         "aliases": ["MONO_CHANNEL"],
-        "description": "Single-channel mono audio format ring matching the stereo ring diameter",
-        "shape": ring(12, 12, 6.5, 1.9),
+        "description": "Single audio channel through one ring matching the stereo ring diameter",
+        "shape": union(
+            ring(12, 12, 6.5, 1.9),
+            line_h(2, 12, 4.5),
+            line_h(17.5, 12, 4.5),
+        ),
     },
     {
         "name": "stereo",
@@ -2971,9 +2956,9 @@ ICONS = [
         "aliases": ["SLUR"],
         "description": "Two musical notes joined overhead by a legato slur arc",
         "shape": union(
-            circle(6.2, 17.5, 2.5),
+            circle(6.65, 17.5, 2.5),
             line_v(8.2, 9.5, 8.0, 1.9),
-            circle(16.2, 15.5, 2.5),
+            circle(16.65, 15.5, 2.5),
             line_v(18.2, 7.5, 8.0, 1.9),
             stroke("M6 7Q12 2.2 18.5 5.2", 2.0),
         ),
@@ -3457,11 +3442,11 @@ ICONS = [
         "aliases": [],
         "description": "Amplitude-modulated formant carrier bars beneath a smooth formant arch",
         "shape": union(
-            stroke("M2.5 18.0Q12.0 1.5 21.5 18.0", 2.0),
-            line_v(7.5, 12.2, 6.2, 1.9),
-            line_v(12.0, 8.8, 9.6, 2.0),
-            line_v(16.5, 12.2, 6.2, 1.9),
-            line_h(2.5, 20.0, 19.0, 1.8),
+            stroke("M2.5 18.7Q12 -8 21.5 18.7", 2.0),
+            line_v(7.5, 9.5, 9.5, 1.9),
+            line_v(12.0, 6, 13, 2.0),
+            line_v(16.5, 9.5, 9.5, 1.9),
+            line_h(1.5, 19.6, 21.0, 1.8),
         ),
     },
     {
@@ -4115,13 +4100,13 @@ ICONS = [
         "name": "tie",
         "category": "Arrangement & Piano Roll",
         "aliases": ["NOTE_TIE"],
-        "description": "Two equal-pitch notes sustained together by an underlying tie arc",
+        "description": "Two equal-pitch notes with downward stems sustained by a tie arc above",
         "shape": union(
-            circle(6.2, 13.5, 2.4),
-            line_v(8.2, 5.5, 8.0, 1.9),
-            circle(16.2, 13.5, 2.4),
-            line_v(18.2, 5.5, 8.0, 1.9),
-            stroke("M6.2 17.6Q11.2 21.5 16.2 17.6", 2.0),
+            circle(6.5, 11, 2.6),
+            line_v(4.85, 11, 10, 1.9),
+            circle(17.5, 11, 2.6),
+            line_v(15.85, 11, 10, 1.9),
+            stroke("M6.5 5.8Q12 1.5 17.5 5.8", 2.0),
         ),
     },
     {
@@ -4153,7 +4138,7 @@ ICONS = [
         "aliases": ["DOTTED_GRID"],
         "description": "Quarter note accompanied by a prominent augmentation dot",
         "shape": union(
-            circle(8.2, 16.5, 3.2),
+            circle(8.5, 16.5, 3.2),
             line_v(10.6, 4.0, 12.5, 2.2),
             circle(17.5, 16.5, 2.4),
         ),
@@ -4164,11 +4149,11 @@ ICONS = [
         "aliases": ["GHOST_NOTE"],
         "description": "Hollow low-velocity ghost note paired with a solid accented note",
         "shape": union(
-            ring(6.2, 16.5, 2.9, 1.6),
+            ring(6.45, 16.5, 2.9, 1.6),
             line_v(8.4, 6.0, 10.5, 1.9),
-            circle(16.2, 16.5, 2.9),
+            circle(16.45, 16.5, 2.9),
             line_v(18.4, 6.0, 10.5, 1.9),
-            line_h(8.0, 6.2, 10.8, 2.0),
+            line_h(7.45, 6.2, 11.9, 2.0),
         ),
     },
     {
@@ -4273,11 +4258,11 @@ ICONS = [
         "name": "direct_out",
         "category": "Mixer & Routing",
         "aliases": ["CHANNEL_OUT"],
-        "description": "Channel strip with a direct outgoing audio arrow",
+        "description": "Channel fader with a direct outgoing audio arrow",
         "shape": union(
-            stroke_rect(2.5, 4.0, 8.0, 16.0, 1.9, 1.5),
-            line_h(5.0, 12.0, 3.0, 1.8),
-            stroke("M10.5 12.0H21.0M17.5 8.5L21.0 12.0L17.5 15.5", 2.0),
+            line_v(6, 3, 18),
+            rect(2.5, 14, 7, 4, 0.8),
+            stroke("M6 8H21M17.5 4.5L21 8L17.5 11.5", 2),
         ),
     },
     {
@@ -4294,30 +4279,26 @@ ICONS = [
         "name": "lufs",
         "category": "Meters & Visualizers",
         "aliases": ["LOUDNESS"],
-        "description": "Integrated loudness meter bars paired with a target loudness pointer",
+        "description": "Letters LU for loudness units above a scale with a target marker",
         "shape": union(
-            rect(4.0, 8.5, 4.2, 12.5, 0.8),
-            rect(10.0, 4.5, 4.2, 16.5, 0.8),
-            line_h(2.5, 10.5, 13.5, 1.6),
-            shape("M21.5 7.5L16.5 10.5L21.5 13.5Z"),
+            stroke("M4 3V13H9.5M13 3V9.5A3.5 3.5 0 0 0 20 9.5V3"),
+            line_h(3, 19, 18, 1.8),
+            circle(15, 19, 2.6),
         ),
     },
     {
         "name": "true_peak",
         "category": "Meters & Visualizers",
         "aliases": ["INTERSAMPLE_PEAK"],
-        "description": "Reconstructed analog curve arching above the 0 dBFS ceiling between digital samples",
+        "description": "Reconstructed curve peaking through the 0 dBFS ceiling between two lower samples",
         "shape": union(
-            line_h(2.5, 10.8, 19.0, 1.8),
+            line_h(2.5, 8, 4.5, 1.8),
+            line_h(17, 8, 4.5, 1.8),
             sample_curve_ribbon(
-                lambda x: 3.8 + 15.7 * (((x - 12.0) / 8.2) ** 2),
-                3.8,
-                20.2,
-                28,
-                2.0,
+                lambda x: 19.5 - 15.5 * math.exp(-(((x - 12) / 4) ** 2)), 3, 21, 28, 2.0
             ),
-            circle(6.2, 11.8, 2.0),
-            circle(17.8, 11.8, 2.0),
+            circle(8, 13.8, 2.2),
+            circle(16, 13.8, 2.2),
         ),
     },
     {
@@ -4326,12 +4307,12 @@ ICONS = [
         "aliases": ["PHASE_CORRELATION"],
         "description": "Horizontal stereo phase-correlation meter with minus and plus polarity cues",
         "shape": union(
-            stroke_rect(2.5, 10.0, 19.0, 7.5, 1.9, 1.5),
-            line_v(12.0, 10.0, 7.5, 1.8),
-            rect(12.0, 11.0, 6.2, 5.5),
-            line_h(3.5, 5.5, 4.5, 1.8),
-            line_h(16.0, 5.5, 4.5, 1.8),
-            line_v(18.25, 3.25, 4.5, 1.8),
+            stroke_rect(2.5, 11.5, 19.0, 7.5, 1.9, 1.5),
+            line_v(12.0, 11.5, 7.5, 1.8),
+            rect(12.0, 12.5, 6.2, 5.5),
+            line_h(3.5, 7, 4.5, 1.8),
+            line_h(16.0, 7, 4.5, 1.8),
+            line_v(18.25, 4.75, 4.5, 1.8),
         ),
     },
     {
@@ -4401,14 +4382,12 @@ ICONS = [
         "name": "mpe",
         "category": "I/O & Hardware",
         "aliases": ["POLY_EXPRESSION"],
-        "description": "Three independent expressive curves representing per-note MPE modulation",
+        "description": "Three separate note touches with independent expression curves",
         "shape": union(
-            stroke("M3.0 17.5Q9.0 17.5 12.0 12.0T21.0 6.5", 1.9),
-            stroke("M3.0 12.0H21.0", 1.8),
-            stroke("M3.0 6.5Q9.0 6.5 12.0 12.0T21.0 17.5", 1.9),
-            circle(5.5, 6.8, 1.8),
-            circle(12.0, 12.0, 2.0),
-            circle(18.5, 17.2, 1.8),
+            stroke("M4 6C11 6 13 3 21 3", 1.9),
+            stroke("M4 12C8 12 9 9.5 12.5 12S17 14.5 21 12", 1.9),
+            stroke("M4 18C11 18 13 21 21 21", 1.9),
+            *(circle(4, y, 2) for y in (6, 12, 18)),
         ),
     },
     {
@@ -4554,12 +4533,8 @@ ICONS = [
         "name": "latency",
         "category": "Meters & Visualizers",
         "aliases": ["AUDIO_LATENCY"],
-        "description": "Input and delayed output pulses separated by a horizontal latency arrow",
-        "shape": union(
-            line_v(3.8, 5.0, 14.0, 2.0),
-            line_v(20.2, 5.0, 14.0, 2.0),
-            stroke("M7.5 12.0H16.2M13.0 8.8L16.4 12.0L13.0 15.2", 2.0),
-        ),
+        "description": "Input pulse above the same pulse delayed on the output",
+        "shape": stroke("M2.5 10H5V4H9.5V10H21.5M2.5 20H13.5V14H18V20H21.5", 2),
     },
     {
         "name": "buffer_size",
@@ -4601,19 +4576,13 @@ ICONS = [
         "name": "sample_rate",
         "category": "Meters & Visualizers",
         "aliases": ["SAMPLING_RATE", "KHZ"],
-        "description": "Discrete time-sampled lollipop impulses along a sine envelope",
+        "description": "Discrete sample impulses above and below the zero axis of a sine wave",
         "shape": union(
-            line_h(2.5, 19.5, 19.0, 1.8),
-            line_v(4.0, 13.5, 6.0, 1.8),
-            circle(4.0, 12.8, 1.7),
-            line_v(8.0, 7.2, 12.3, 1.8),
-            circle(8.0, 6.5, 1.7),
-            line_v(12.0, 10.5, 9.0, 1.8),
-            circle(12.0, 9.8, 1.7),
-            line_v(16.0, 14.5, 5.0, 1.8),
-            circle(16.0, 13.8, 1.7),
-            line_v(20.0, 8.5, 11.0, 1.8),
-            circle(20.0, 7.8, 1.7),
+            line_h(2, 12, 20, 1.8),
+            *(
+                union(line_v(x, min(y, 12), abs(y - 12), 1.8), circle(x, y, 2))
+                for x, y in ((4.5, 7), (9.5, 4), (14.5, 20), (19.5, 17))
+            ),
         ),
     },
     {
@@ -4854,7 +4823,9 @@ ICONS = [
         "shape": union(
             line_v(8, 2, 15.8, 2),
             line_v(16, 6.2, 15.8, 2),
-            stroke("M7 10L17 7M7 17L17 14", 2.8, False),
+            # The crossbars end flush with the outer edges of both stems.
+            shape("M7 8.6L17 5.6V8.4L7 11.4Z"),
+            shape("M7 15.6L17 12.6V15.4L7 18.4Z"),
         ),
     },
     {
@@ -4948,11 +4919,10 @@ ICONS = [
         "name": "follow_selection",
         "category": "Application & GUI",
         "aliases": [],
-        "description": "A central target and crosshairs for following the current selection",
+        "description": "A centered target inside selection corners for following the selection",
         "shape": union(
-            ring(12, 12, 8),
-            circle(12, 12, 2.75),
-            stroke("M2 12H5M19 12H22M12 2V5M12 19V22"),
+            stroke("M3 8V3H8M16 3H21V8M21 16V21H16M8 21H3V16"),
+            circle(12, 12, 3.75),
         ),
     },
     {
@@ -5049,12 +5019,15 @@ ICONS = [
         "name": "auto_arrange",
         "category": "Application & GUI",
         "aliases": [],
-        "description": "Staggered modules in connected columns for automatic signal flow layout",
+        "description": "Modules arranged by signal flow with a sparkle for the automatic action",
         "shape": union(
-            patch_node(2, 8.5, 7, 7),
+            patch_node(2, 2, 7, 7),
+            patch_node(2, 15, 7, 7),
             patch_node(15, 2, 7, 7),
-            patch_node(15, 15, 7, 7),
-            stroke("M9 12H12M15 5.5H12V18.5H15", 1.8),
+            stroke("M9 5.5H15M9 18.5H12V5.5", 1.8),
+            shape(
+                "M18.5 13L19.8 15.95L22.75 17.25L19.8 18.55L18.5 21.5L17.2 18.55L14.25 17.25L17.2 15.95Z"
+            ),
         ),
     },
 ]

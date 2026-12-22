@@ -2,7 +2,7 @@
 
 <!-- badges -->
 [![Build status](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml)
-[![Font version 1.418](https://img.shields.io/badge/version-1.418-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
+[![Font version 1.419](https://img.shields.io/badge/version-1.419-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
 [![418 icons](https://img.shields.io/badge/icons-418-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
 <!-- end badges -->
 
