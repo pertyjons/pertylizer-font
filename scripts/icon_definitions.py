@@ -4878,7 +4878,7 @@ ICONS = [
     {
         "name": "match_case",
         "category": "Application & GUI",
-        "aliases": [],
+        "aliases": ["FONT_FAMILY"],
         "description": "An uppercase A and lowercase a for case-sensitive search",
         "shape": union(
             stroke("M2.5 18L7.5 5L12.5 18M4.2 14H10.8"),

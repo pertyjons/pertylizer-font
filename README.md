@@ -424,7 +424,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![layout grid](assets/icons/src/layout_grid.svg) | `layout_grid` | `U+E09A` | `MODULE_RACK` |
 | ![link](assets/icons/src/link.svg) | `link` | `U+E0A0` | `CHAIN_LINK` |
 | ![lock](assets/icons/src/lock.svg) | `lock` | `U+E09C` | `LOCKED` |
-| ![match case](assets/icons/src/match_case.svg) | `match_case` | `U+E190` | — |
+| ![match case](assets/icons/src/match_case.svg) | `match_case` | `U+E190` | `FONT_FAMILY` |
 | ![mind map](assets/icons/src/mind_map.svg) | `mind_map` | `U+E098` | `NODE_GRAPH` |
 | ![missing sample](assets/icons/src/missing_sample.svg) | `missing_sample` | `U+E16E` | `OFFLINE_SAMPLE` |
 | ![more](assets/icons/src/more.svg) | `more` | `U+E0A3` | `MORE_VERT` |

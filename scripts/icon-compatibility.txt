@@ -398,7 +398,7 @@ E18C natural ACCIDENTAL_NATURAL
 E18D octave_up OCTAVE_HIGHER
 E18E octave_down OCTAVE_LOWER
 E18F time_signature METER_SIGNATURE
-E190 match_case
+E190 match_case FONT_FAMILY
 E191 whole_word
 E192 timer
 E193 file
