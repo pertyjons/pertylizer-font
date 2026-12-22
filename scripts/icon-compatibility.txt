@@ -406,3 +406,13 @@ E194 note_list
 E195 note_history
 E196 follow_selection
 E197 auto_open
+E198 zoom_actual_size
+E199 theme_light
+E19A theme_dark
+E19B density_compact
+E19C density_standard
+E19D density_comfortable
+E19E instrument_bass
+E19F instrument_lead
+E1A0 instrument_drums
+E1A1 auto_arrange

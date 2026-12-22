@@ -46,6 +46,14 @@ from icon_components import (
 # ICON DEFINITIONS
 # ==============================================================================
 
+
+def density_rows(spacing):
+    # 88 font units keep the horizontal edges aligned in both exports.
+    return union(
+        *(stroke(f"M3 {y}H21", 2.0625) for y in (12 - spacing, 12, 12 + spacing))
+    )
+
+
 ICONS = [
     # --------------------------------------------------------------------------
     # 1. Synthesis & Sound Generators
@@ -4953,6 +4961,101 @@ ICONS = [
         "aliases": [],
         "description": "An arrow entering a panel for automatic opening on selection",
         "shape": union(stroke("M9 7V4H21V20H9V17M3 12H16M12 8L16 12L12 16")),
+    },
+    {
+        "name": "zoom_actual_size",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "The ratio 1:1 for restoring UI or canvas zoom to 100%",
+        "shape": union(
+            stroke("M2.5 8L5.5 5V19M2.5 19H8.5M15.5 8L18.5 5V19M15.5 19H21.5", 2.2),
+            circle(12, 9, 1.45),
+            circle(12, 15, 1.45),
+        ),
+    },
+    {
+        "name": "theme_light",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A sun with eight rays for the light theme",
+        "shape": union(
+            ring(12, 12, 5.5),
+            *(rotate(stroke("M12 2V4.5"), angle) for angle in range(0, 360, 45)),
+        ),
+    },
+    {
+        "name": "theme_dark",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A crescent moon for the dark theme",
+        "shape": subtract(circle(12, 12, 9.5), circle(16, 8, 8.5)),
+    },
+    {
+        "name": "density_compact",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "Three closely spaced rows for compact controls",
+        "shape": density_rows(4),
+    },
+    {
+        "name": "density_standard",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "Three evenly spaced rows for standard control spacing",
+        "shape": density_rows(6),
+    },
+    {
+        "name": "density_comfortable",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "Three widely spaced rows for comfortable control spacing",
+        "shape": density_rows(8),
+    },
+    {
+        "name": "instrument_bass",
+        "category": "Synthesis & Generators",
+        "aliases": [],
+        "description": "A bass clef with two dots for low-register instruments",
+        "shape": union(
+            circle(5, 9, 2.5),
+            stroke("M3.5 9C3.5 1.5 15 1.5 15 9C15 14 10 18 4 20.5", 2.4),
+            circle(19.5, 6, 1.6),
+            circle(19.5, 12, 1.6),
+        ),
+    },
+    {
+        "name": "instrument_lead",
+        "category": "Synthesis & Generators",
+        "aliases": [],
+        "description": "Three ascending notes for a melodic lead instrument",
+        "shape": union(
+            *(
+                union(circle(x, y, 2.55), stroke(f"M{x + 1.55} {y}v-7"))
+                for x, y in [(4, 19), (11, 14.5), (18, 10)]
+            )
+        ),
+    },
+    {
+        "name": "instrument_drums",
+        "category": "Synthesis & Generators",
+        "aliases": [],
+        "description": "A drum with a curved rim and tension rods for drum instruments",
+        "shape": union(
+            stroke("M3 7C3 2 21 2 21 7S3 12 3 7ZM3 7V17C3 22 21 22 21 17V7"),
+            stroke("M8 10.5V20M16 10.5V20", 1.8),
+        ),
+    },
+    {
+        "name": "auto_arrange",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "Staggered modules in connected columns for automatic signal flow layout",
+        "shape": union(
+            patch_node(2, 8.5, 7, 7),
+            patch_node(15, 2, 7, 7),
+            patch_node(15, 15, 7, 7),
+            stroke("M9 12H12M15 5.5H12V18.5H15", 1.8),
+        ),
     },
 ]
 

@@ -406,5 +406,15 @@
   "note_list": "E194",
   "note_history": "E195",
   "follow_selection": "E196",
-  "auto_open": "E197"
+  "auto_open": "E197",
+  "zoom_actual_size": "E198",
+  "theme_light": "E199",
+  "theme_dark": "E19A",
+  "density_compact": "E19B",
+  "density_standard": "E19C",
+  "density_comfortable": "E19D",
+  "instrument_bass": "E19E",
+  "instrument_lead": "E19F",
+  "instrument_drums": "E1A0",
+  "auto_arrange": "E1A1"
 }

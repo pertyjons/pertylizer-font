@@ -2,12 +2,12 @@
 
 <!-- badges -->
 [![Build status](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml)
-[![Font version 1.408](https://img.shields.io/badge/version-1.408-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
-[![408 icons](https://img.shields.io/badge/icons-408-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
+[![Font version 1.418](https://img.shields.io/badge/version-1.418-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
+[![418 icons](https://img.shields.io/badge/icons-418-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
 <!-- end badges -->
 
 Pertylizer Font was created primarily for [Pertylizer](https://github.com/pertyjons/pertylizer),
-a modular audio workstation written in Rust. You can also use its <!-- count -->408<!-- end count -->
+a modular audio workstation written in Rust. You can also use its <!-- count -->418<!-- end count -->
 monochrome icons in other audio applications, synthesizers and plug-ins as a TrueType font or individual SVGs.
 
 ![Transport, synthesis, mixing and effects icons with the Amiga and Commodore emblems](assets/sample.svg)
@@ -39,6 +39,9 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![fof](assets/icons/src/fof.svg) | `fof` | `U+E11E` | `FOF_SYNTH` |
 | ![fractal osc](assets/icons/src/fractal_osc.svg) | `fractal_osc` | `U+E008` | `SEEDLING` |
 | ![granular](assets/icons/src/granular.svg) | `granular` | `U+E007` | `RHYTHM` |
+| ![instrument bass](assets/icons/src/instrument_bass.svg) | `instrument_bass` | `U+E19E` | — |
+| ![instrument drums](assets/icons/src/instrument_drums.svg) | `instrument_drums` | `U+E1A0` | — |
+| ![instrument lead](assets/icons/src/instrument_lead.svg) | `instrument_lead` | `U+E19F` | — |
 | ![la synth](assets/icons/src/la_synth.svg) | `la_synth` | `U+E10F` | `LINEAR_ARITHMETIC` |
 | ![loop forward](assets/icons/src/loop_forward.svg) | `loop_forward` | `U+E182` | `FORWARD_LOOP` |
 | ![loop reverse](assets/icons/src/loop_reverse.svg) | `loop_reverse` | `U+E183` | `REVERSE_LOOP` |
@@ -397,6 +400,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![ab compare](assets/icons/src/ab_compare.svg) | `ab_compare` | `U+E10A` | `COMPARE` |
 | ![add](assets/icons/src/add.svg) | `add` | `U+E082` | `PLUS` |
 | ![alert](assets/icons/src/alert.svg) | `alert` | `U+E093` | `ALERT_OCTAGON` |
+| ![auto arrange](assets/icons/src/auto_arrange.svg) | `auto_arrange` | `U+E1A1` | — |
 | ![auto open](assets/icons/src/auto_open.svg) | `auto_open` | `U+E197` | — |
 | ![buffer size](assets/icons/src/buffer_size.svg) | `buffer_size` | `U+E170` | `AUDIO_BUFFER` |
 | ![clipboard](assets/icons/src/clipboard.svg) | `clipboard` | `U+E088` | `PASTE` |
@@ -404,6 +408,9 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![code](assets/icons/src/code.svg) | `code` | `U+E097` | `SCRIPT` |
 | ![cpu](assets/icons/src/cpu.svg) | `cpu` | `U+E091` | `DSP_LOAD` |
 | ![delete bin](assets/icons/src/delete_bin.svg) | `delete_bin` | `U+E084` | `TRASH` |
+| ![density comfortable](assets/icons/src/density_comfortable.svg) | `density_comfortable` | `U+E19D` | — |
+| ![density compact](assets/icons/src/density_compact.svg) | `density_compact` | `U+E19B` | — |
+| ![density standard](assets/icons/src/density_standard.svg) | `density_standard` | `U+E19C` | — |
 | ![download](assets/icons/src/download.svg) | `download` | `U+E0DC` | — |
 | ![edit](assets/icons/src/edit.svg) | `edit` | `U+E085` | `PENCIL` |
 | ![error warning](assets/icons/src/error_warning.svg) | `error_warning` | `U+E092` | `WARNING` |
@@ -458,6 +465,8 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![star](assets/icons/src/star.svg) | `star` | `U+E108` | `FAVORITE` |
 | ![star active](assets/icons/src/star_active.svg) | `star_active` | `U+E109` | `FAVORITE_ACTIVE` |
 | ![terminal box](assets/icons/src/terminal_box.svg) | `terminal_box` | `U+E096` | `CONSOLE_BOX` |
+| ![theme dark](assets/icons/src/theme_dark.svg) | `theme_dark` | `U+E19A` | — |
+| ![theme light](assets/icons/src/theme_light.svg) | `theme_light` | `U+E199` | — |
 | ![timer](assets/icons/src/timer.svg) | `timer` | `U+E192` | — |
 | ![undo](assets/icons/src/undo.svg) | `undo` | `U+E08E` | `HISTORY_BACK` |
 | ![unlink](assets/icons/src/unlink.svg) | `unlink` | `U+E0A1` | `BROKEN_LINK` |
@@ -466,6 +475,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![upload](assets/icons/src/upload.svg) | `upload` | `U+E0DD` | — |
 | ![whole word](assets/icons/src/whole_word.svg) | `whole_word` | `U+E191` | — |
 | ![xrun](assets/icons/src/xrun.svg) | `xrun` | `U+E171` | `BUFFER_UNDERRUN`, `DROPOUT` |
+| ![zoom actual size](assets/icons/src/zoom_actual_size.svg) | `zoom_actual_size` | `U+E198` | — |
 | ![zoom in](assets/icons/src/zoom_in.svg) | `zoom_in` | `U+E0D1` | — |
 | ![zoom out](assets/icons/src/zoom_out.svg) | `zoom_out` | `U+E0D2` | — |
 
@@ -561,9 +571,9 @@ aliases and codepoints. Names and aliases must be unambiguous regardless of case
 
 - For a new icon, choose an unused codepoint from `U+E000`–`U+F8FF`.
   Use four uppercase hex digits without the `U+` prefix in
-  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E198"`.
+  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E1A2"`.
 - Append a matching line to [icon-compatibility.txt](scripts/icon-compatibility.txt)
-  with space-separated fields, for example `E198 new_icon EXAMPLE_ALIAS`.
+  with space-separated fields, for example `E1A2 new_icon EXAMPLE_ALIAS`.
   When adding an alias to an existing icon, append it to the corresponding line too.
 - Run `python scripts/build_font.py` after editing. It regenerates the TTF, SVGs,
   catalogue, banner, icon count and README tables. Edit the generator for table layout changes.
