@@ -2,12 +2,12 @@
 
 <!-- badges -->
 [![Build status](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml)
-[![Font version 1.400](https://img.shields.io/badge/version-1.400-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
-[![400 icons](https://img.shields.io/badge/icons-400-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
+[![Font version 1.408](https://img.shields.io/badge/version-1.408-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
+[![408 icons](https://img.shields.io/badge/icons-408-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
 <!-- end badges -->
 
 Pertylizer Font was created primarily for [Pertylizer](https://github.com/pertyjons/pertylizer),
-a modular audio workstation written in Rust. You can also use its <!-- count -->400<!-- end count -->
+a modular audio workstation written in Rust. You can also use its <!-- count -->408<!-- end count -->
 monochrome icons in other audio applications, synthesizers and plug-ins as a TrueType font or individual SVGs.
 
 ![Transport, synthesis, mixing and effects icons with the Amiga and Commodore emblems](assets/sample.svg)
@@ -317,6 +317,8 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![note](assets/icons/src/note.svg) | `note` | `U+E067` | `MUSIC_NOTE` |
 | ![note double](assets/icons/src/note_double.svg) | `note_double` | `U+E068` | `BEAMED_NOTES` |
 | ![note fx](assets/icons/src/note_fx.svg) | `note_fx` | `U+E125` | `MIDI_FX` |
+| ![note history](assets/icons/src/note_history.svg) | `note_history` | `U+E195` | — |
+| ![note list](assets/icons/src/note_list.svg) | `note_list` | `U+E194` | — |
 | ![octave down](assets/icons/src/octave_down.svg) | `octave_down` | `U+E18E` | `OCTAVE_LOWER` |
 | ![octave up](assets/icons/src/octave_up.svg) | `octave_up` | `U+E18D` | `OCTAVE_HIGHER` |
 | ![pattern](assets/icons/src/pattern.svg) | `pattern` | `U+E123` | `MUSICAL_PATTERN` |
@@ -395,6 +397,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![ab compare](assets/icons/src/ab_compare.svg) | `ab_compare` | `U+E10A` | `COMPARE` |
 | ![add](assets/icons/src/add.svg) | `add` | `U+E082` | `PLUS` |
 | ![alert](assets/icons/src/alert.svg) | `alert` | `U+E093` | `ALERT_OCTAGON` |
+| ![auto open](assets/icons/src/auto_open.svg) | `auto_open` | `U+E197` | — |
 | ![buffer size](assets/icons/src/buffer_size.svg) | `buffer_size` | `U+E170` | `AUDIO_BUFFER` |
 | ![clipboard](assets/icons/src/clipboard.svg) | `clipboard` | `U+E088` | `PASTE` |
 | ![close](assets/icons/src/close.svg) | `close` | `U+E083` | `CROSS`, `CANCEL` |
@@ -408,9 +411,11 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![external link](assets/icons/src/external_link.svg) | `external_link` | `U+E0BC` | — |
 | ![eye](assets/icons/src/eye.svg) | `eye` | `U+E09E` | `VISIBLE` |
 | ![eye off](assets/icons/src/eye_off.svg) | `eye_off` | `U+E09F` | `HIDDEN` |
+| ![file](assets/icons/src/file.svg) | `file` | `U+E193` | — |
 | ![file copy](assets/icons/src/file_copy.svg) | `file_copy` | `U+E086` | `DUPLICATE` |
 | ![folder add](assets/icons/src/folder_add.svg) | `folder_add` | `U+E089` | `NEW_FOLDER` |
 | ![folder open](assets/icons/src/folder_open.svg) | `folder_open` | `U+E08A` | `DIRECTORY` |
+| ![follow selection](assets/icons/src/follow_selection.svg) | `follow_selection` | `U+E196` | — |
 | ![fullscreen](assets/icons/src/fullscreen.svg) | `fullscreen` | `U+E09B` | `MAXIMIZE` |
 | ![fullscreen exit](assets/icons/src/fullscreen_exit.svg) | `fullscreen_exit` | `U+E0EC` | `MINIMIZE`, `EXIT_FULLSCREEN` |
 | ![history](assets/icons/src/history.svg) | `history` | `U+E0C1` | `RECENT` |
@@ -419,6 +424,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![layout grid](assets/icons/src/layout_grid.svg) | `layout_grid` | `U+E09A` | `MODULE_RACK` |
 | ![link](assets/icons/src/link.svg) | `link` | `U+E0A0` | `CHAIN_LINK` |
 | ![lock](assets/icons/src/lock.svg) | `lock` | `U+E09C` | `LOCKED` |
+| ![match case](assets/icons/src/match_case.svg) | `match_case` | `U+E190` | — |
 | ![mind map](assets/icons/src/mind_map.svg) | `mind_map` | `U+E098` | `NODE_GRAPH` |
 | ![missing sample](assets/icons/src/missing_sample.svg) | `missing_sample` | `U+E16E` | `OFFLINE_SAMPLE` |
 | ![more](assets/icons/src/more.svg) | `more` | `U+E0A3` | `MORE_VERT` |
@@ -452,11 +458,13 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![star](assets/icons/src/star.svg) | `star` | `U+E108` | `FAVORITE` |
 | ![star active](assets/icons/src/star_active.svg) | `star_active` | `U+E109` | `FAVORITE_ACTIVE` |
 | ![terminal box](assets/icons/src/terminal_box.svg) | `terminal_box` | `U+E096` | `CONSOLE_BOX` |
+| ![timer](assets/icons/src/timer.svg) | `timer` | `U+E192` | — |
 | ![undo](assets/icons/src/undo.svg) | `undo` | `U+E08E` | `HISTORY_BACK` |
 | ![unlink](assets/icons/src/unlink.svg) | `unlink` | `U+E0A1` | `BROKEN_LINK` |
 | ![unlock](assets/icons/src/unlock.svg) | `unlock` | `U+E09D` | `UNLOCKED` |
 | ![unpin](assets/icons/src/unpin.svg) | `unpin` | `U+E0C5` | — |
 | ![upload](assets/icons/src/upload.svg) | `upload` | `U+E0DD` | — |
+| ![whole word](assets/icons/src/whole_word.svg) | `whole_word` | `U+E191` | — |
 | ![xrun](assets/icons/src/xrun.svg) | `xrun` | `U+E171` | `BUFFER_UNDERRUN`, `DROPOUT` |
 | ![zoom in](assets/icons/src/zoom_in.svg) | `zoom_in` | `U+E0D1` | — |
 | ![zoom out](assets/icons/src/zoom_out.svg) | `zoom_out` | `U+E0D2` | — |
@@ -553,9 +561,9 @@ aliases and codepoints. Names and aliases must be unambiguous regardless of case
 
 - For a new icon, choose an unused codepoint from `U+E000`–`U+F8FF`.
   Use four uppercase hex digits without the `U+` prefix in
-  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E190"`.
+  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E198"`.
 - Append a matching line to [icon-compatibility.txt](scripts/icon-compatibility.txt)
-  with space-separated fields, for example `E190 new_icon EXAMPLE_ALIAS`.
+  with space-separated fields, for example `E198 new_icon EXAMPLE_ALIAS`.
   When adding an alias to an existing icon, append it to the corresponding line too.
 - Run `python scripts/build_font.py` after editing. It regenerates the TTF, SVGs,
   catalogue, banner, icon count and README tables. Edit the generator for table layout changes.

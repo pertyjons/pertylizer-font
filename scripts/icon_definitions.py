@@ -4875,6 +4875,85 @@ ICONS = [
             )
         ),
     },
+    {
+        "name": "match_case",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "An uppercase A and lowercase a for case-sensitive search",
+        "shape": union(
+            stroke("M2.5 18L7.5 5L12.5 18M4.2 14H10.8"),
+            ring(18, 14.5, 4, 1.9),
+            stroke("M21 11V18"),
+        ),
+    },
+    {
+        "name": "whole_word",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A short word between two end stops for whole-word search",
+        "shape": union(
+            stroke("M3 15V19H21V15"),
+            ring(8, 10, 3.8, 1.9),
+            stroke("M11 7V13M15 4V13"),
+            ring(17.8, 10, 3.8, 1.9),
+        ),
+    },
+    {
+        "name": "timer",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "Stopwatch with a crown and angled hand for elapsed time",
+        "shape": union(
+            ring(12, 13.5, 8.5),
+            stroke("M10 2.5H14M12 2.5V5M12 13.5L15 10M18 7.5L20 5.5"),
+            circle(12, 13.5, 1.5),
+        ),
+    },
+    {
+        "name": "file",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "Single document with a folded corner for a file",
+        "shape": stroke("M5 3H14L19 8V21H5ZM14 3V8H19M9 12H15M9 16H13"),
+    },
+    {
+        "name": "note_list",
+        "category": "Arrangement & Piano Roll",
+        "aliases": [],
+        "description": "A musical note alongside three rows for the list of notes",
+        "shape": union(
+            circle(5, 16.5, 3), stroke("M7 16V5L10 6M14 6H21M14 12H21M14 18H21")
+        ),
+    },
+    {
+        "name": "note_history",
+        "category": "Arrangement & Piano Roll",
+        "aliases": [],
+        "description": "A musical note inside a backward arrow for recently played notes",
+        "shape": union(
+            stroke("M3 5V10H8M3 10C5 0 20 0 21 11C22 21 9 25 4 17"),
+            circle(11, 14.5, 2.5),
+            stroke("M12.5 14V8L15 9"),
+        ),
+    },
+    {
+        "name": "follow_selection",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A central target and crosshairs for following the current selection",
+        "shape": union(
+            ring(12, 12, 8),
+            circle(12, 12, 2.75),
+            stroke("M2 12H5M19 12H22M12 2V5M12 19V22"),
+        ),
+    },
+    {
+        "name": "auto_open",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "An arrow entering a panel for automatic opening on selection",
+        "shape": union(stroke("M9 7V4H21V20H9V17M3 12H16M12 8L16 12L12 16")),
+    },
 ]
 
 

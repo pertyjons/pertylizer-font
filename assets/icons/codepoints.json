@@ -398,5 +398,13 @@
   "natural": "E18C",
   "octave_up": "E18D",
   "octave_down": "E18E",
-  "time_signature": "E18F"
+  "time_signature": "E18F",
+  "match_case": "E190",
+  "whole_word": "E191",
+  "timer": "E192",
+  "file": "E193",
+  "note_list": "E194",
+  "note_history": "E195",
+  "follow_selection": "E196",
+  "auto_open": "E197"
 }

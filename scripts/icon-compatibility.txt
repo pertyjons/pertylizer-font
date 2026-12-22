@@ -398,3 +398,11 @@ E18C natural ACCIDENTAL_NATURAL
 E18D octave_up OCTAVE_HIGHER
 E18E octave_down OCTAVE_LOWER
 E18F time_signature METER_SIGNATURE
+E190 match_case
+E191 whole_word
+E192 timer
+E193 file
+E194 note_list
+E195 note_history
+E196 follow_selection
+E197 auto_open
