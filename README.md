@@ -587,9 +587,14 @@ See the [icon design guidelines](docs/icon-design-rules.md) for details.
 ## Publishing
 
 After the checks pass on `main`, GitHub Actions deploys the [catalogue](https://pertyjons.github.io/pertylizer-font/).
-To release a new font, update [VERSION](VERSION), rebuild the assets and commit the changes.
-Push a tag matching `v$(cat VERSION)`. The release job verifies the tag and publishes
+To release a new font, increase [VERSION](VERSION) (format `X.YYY`), rebuild the assets
+and commit the changes together. Once the push to `main` passes verification, GitHub
+Actions creates an annotated tag such as `v1.408` on the verified commit and publishes
 the TTF, SVG archive, offline catalogue, codepoint map and license files.
+
+Pushes with an unchanged version skip publication. If publication fails, rerun the
+failed job. It can reuse a tag on the same commit and refuses to move an existing tag.
+Manually pushed `v` tags must match the tagged commit’s `VERSION`.
 
 ## License
 
