@@ -2,12 +2,12 @@
 
 <!-- badges -->
 [![Build status](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml)
-[![Font version 1.419](https://img.shields.io/badge/version-1.419-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
-[![418 icons](https://img.shields.io/badge/icons-418-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
+[![Font version 1.428](https://img.shields.io/badge/version-1.428-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
+[![428 icons](https://img.shields.io/badge/icons-428-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
 <!-- end badges -->
 
 Pertylizer Font was created primarily for [Pertylizer](https://github.com/pertyjons/pertylizer),
-a modular audio workstation written in Rust. You can also use its <!-- count -->418<!-- end count -->
+a modular audio workstation written in Rust. You can also use its <!-- count -->428<!-- end count -->
 monochrome icons in other audio applications, synthesizers and plug-ins as a TrueType font or individual SVGs.
 
 ![Transport, synthesis, mixing and effects icons with the Amiga and Commodore emblems](assets/sample.svg)
@@ -208,6 +208,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![invert phase](assets/icons/src/invert_phase.svg) | `invert_phase` | `U+E04E` | `PHASE_FLIP` |
 | ![master track](assets/icons/src/master_track.svg) | `master_track` | `U+E04B` | `MASTER_BUS` |
 | ![mixer](assets/icons/src/mixer.svg) | `mixer` | `U+E043` | `EQUALIZER`, `CONSOLE` |
+| ![mixer tap](assets/icons/src/mixer_tap.svg) | `mixer_tap` | `U+E1A3` | — |
 | ![mono](assets/icons/src/mono.svg) | `mono` | `U+E0EA` | `MONO_CHANNEL` |
 | ![mute](assets/icons/src/mute.svg) | `mute` | `U+E047` | `MUTE_BUTTON` |
 | ![mute active](assets/icons/src/mute_active.svg) | `mute_active` | `U+E0E7` | — |
@@ -332,6 +333,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![ratchet](assets/icons/src/ratchet.svg) | `ratchet` | `U+E14B` | `STEP_RATCHET` |
 | ![rest](assets/icons/src/rest.svg) | `rest` | `U+E14D` | `NOTE_REST`, `SILENCE_STEP` |
 | ![root note](assets/icons/src/root_note.svg) | `root_note` | `U+E14A` | `BASE_KEY` |
+| ![sample map](assets/icons/src/sample_map.svg) | `sample_map` | `U+E1A7` | — |
 | ![scale snap](assets/icons/src/scale_snap.svg) | `scale_snap` | `U+E130` | `SCALE_LOCK`, `KEY_SCALE` |
 | ![sharp](assets/icons/src/sharp.svg) | `sharp` | `U+E18A` | `ACCIDENTAL_SHARP` |
 | ![step sequencer](assets/icons/src/step_sequencer.svg) | `step_sequencer` | `U+E066` | `PAD_GRID` |
@@ -374,7 +376,9 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 
 | Icon | Name | Codepoint | Aliases |
 |:---:|---|---|---|
+| ![analysis overview](assets/icons/src/analysis_overview.svg) | `analysis_overview` | `U+E1A4` | — |
 | ![audio analyze](assets/icons/src/audio_analyze.svg) | `audio_analyze` | `U+E0C0` | `ANALYZE_AUDIO` |
+| ![audio capture](assets/icons/src/audio_capture.svg) | `audio_capture` | `U+E1A6` | — |
 | ![beat detector](assets/icons/src/beat_detector.svg) | `beat_detector` | `U+E115` | `ONSET_DETECTOR` |
 | ![clipping](assets/icons/src/clipping.svg) | `clipping` | `U+E156` | `OVERLOAD`, `PEAK_CLIP` |
 | ![correlation](assets/icons/src/correlation.svg) | `correlation` | `U+E15D` | `PHASE_CORRELATION` |
@@ -392,6 +396,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![spectrum analyzer](assets/icons/src/spectrum_analyzer.svg) | `spectrum_analyzer` | `U+E07E` | `SPECTRUM`, `FFT` |
 | ![true peak](assets/icons/src/true_peak.svg) | `true_peak` | `U+E15C` | `INTERSAMPLE_PEAK` |
 | ![tuner](assets/icons/src/tuner.svg) | `tuner` | `U+E081` | `PITCH_TUNER` |
+| ![waveform time](assets/icons/src/waveform_time.svg) | `waveform_time` | `U+E1A5` | — |
 
 ## Application & GUI
 
@@ -411,6 +416,8 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![density comfortable](assets/icons/src/density_comfortable.svg) | `density_comfortable` | `U+E19D` | — |
 | ![density compact](assets/icons/src/density_compact.svg) | `density_compact` | `U+E19B` | — |
 | ![density standard](assets/icons/src/density_standard.svg) | `density_standard` | `U+E19C` | — |
+| ![detach panel](assets/icons/src/detach_panel.svg) | `detach_panel` | `U+E1A9` | — |
+| ![dock panel](assets/icons/src/dock_panel.svg) | `dock_panel` | `U+E1AA` | — |
 | ![download](assets/icons/src/download.svg) | `download` | `U+E0DC` | — |
 | ![edit](assets/icons/src/edit.svg) | `edit` | `U+E085` | `PENCIL` |
 | ![error warning](assets/icons/src/error_warning.svg) | `error_warning` | `U+E092` | `WARNING` |
@@ -428,6 +435,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![history](assets/icons/src/history.svg) | `history` | `U+E0C1` | `RECENT` |
 | ![home](assets/icons/src/home.svg) | `home` | `U+E0C2` | — |
 | ![information](assets/icons/src/information.svg) | `information` | `U+E094` | `INFO` |
+| ![inspector](assets/icons/src/inspector.svg) | `inspector` | `U+E1A8` | — |
 | ![layout grid](assets/icons/src/layout_grid.svg) | `layout_grid` | `U+E09A` | `MODULE_RACK` |
 | ![link](assets/icons/src/link.svg) | `link` | `U+E0A0` | `CHAIN_LINK` |
 | ![lock](assets/icons/src/lock.svg) | `lock` | `U+E09C` | `LOCKED` |
@@ -439,6 +447,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![oversampling](assets/icons/src/oversampling.svg) | `oversampling` | `U+E172` | `UPSAMPLE` |
 | ![palette](assets/icons/src/palette.svg) | `palette` | `U+E099` | `COLOR_PICKER` |
 | ![panel bottom](assets/icons/src/panel_bottom.svg) | `panel_bottom` | `U+E10D` | `DOCK_BOTTOM` |
+| ![panel top](assets/icons/src/panel_top.svg) | `panel_top` | `U+E1AB` | `DOCK_TOP` |
 | ![patch new](assets/icons/src/patch_new.svg) | `patch_new` | `U+E0BE` | `NEW_PATCH` |
 | ![patch presets](assets/icons/src/patch_presets.svg) | `patch_presets` | `U+E0BF` | `PRESET_BROWSER` |
 | ![pin](assets/icons/src/pin.svg) | `pin` | `U+E0C3` | — |
@@ -451,6 +460,7 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![question](assets/icons/src/question.svg) | `question` | `U+E095` | `HELP` |
 | ![redo](assets/icons/src/redo.svg) | `redo` | `U+E08F` | `HISTORY_FORWARD` |
 | ![refresh](assets/icons/src/refresh.svg) | `refresh` | `U+E0C6` | `RELOAD` |
+| ![render note](assets/icons/src/render_note.svg) | `render_note` | `U+E1A2` | — |
 | ![reset default](assets/icons/src/reset_default.svg) | `reset_default` | `U+E16D` | `INIT_PATCH`, `DEFAULT_VALUE` |
 | ![revert](assets/icons/src/revert.svg) | `revert` | `U+E168` | `REVERT_FILE` |
 | ![sample import](assets/icons/src/sample_import.svg) | `sample_import` | `U+E0E2` | — |
@@ -571,9 +581,9 @@ aliases and codepoints. Names and aliases must be unambiguous regardless of case
 
 - For a new icon, choose an unused codepoint from `U+E000`–`U+F8FF`.
   Use four uppercase hex digits without the `U+` prefix in
-  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E1A2"`.
+  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E1AC"`.
 - Append a matching line to [icon-compatibility.txt](scripts/icon-compatibility.txt)
-  with space-separated fields, for example `E1A2 new_icon EXAMPLE_ALIAS`.
+  with space-separated fields, for example `E1AC new_icon EXAMPLE_ALIAS`.
   When adding an alias to an existing icon, append it to the corresponding line too.
 - Run `python scripts/build_font.py` after editing. It regenerates the TTF, SVGs,
   catalogue, banner, icon count and README tables. Edit the generator for table layout changes.

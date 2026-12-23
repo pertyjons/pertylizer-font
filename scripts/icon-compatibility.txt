@@ -416,3 +416,13 @@ E19E instrument_bass
 E19F instrument_lead
 E1A0 instrument_drums
 E1A1 auto_arrange
+E1A2 render_note
+E1A3 mixer_tap
+E1A4 analysis_overview
+E1A5 waveform_time
+E1A6 audio_capture
+E1A7 sample_map
+E1A8 inspector
+E1A9 detach_panel
+E1AA dock_panel
+E1AB panel_top DOCK_TOP

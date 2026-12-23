@@ -5030,6 +5030,127 @@ ICONS = [
             ),
         ),
     },
+    {
+        "name": "render_note",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A note with a chevron pointing into a waveform for rendering to audio",
+        "shape": union(
+            circle(3.8, 17.5, 2.6),
+            line_v(5.4, 4, 13.5),
+            stroke("M9 8.8L12.5 12L9 15.2", 1.8),
+            line_v(16.1, 9, 6, 1.5),
+            line_v(19.1, 5, 14, 1.5),
+            line_v(22.1, 8, 8, 1.5),
+        ),
+    },
+    {
+        "name": "mixer_tap",
+        "category": "Mixer & Routing",
+        "aliases": [],
+        "description": "A channel fader with a branch to a probe dot for a mixer tap",
+        "shape": union(
+            stroke("M7 3V12M7 18V21"),
+            stroke_rect(2, 12, 10, 6, 2, 1.5),
+            stroke("M7 7H18", 1.8),
+            circle(18.75, 7, 3),
+        ),
+    },
+    {
+        "name": "analysis_overview",
+        "category": "Meters & Visualizers",
+        "aliases": [],
+        "description": "A signal trace stacked above frequency bars for the analysis overview",
+        "shape": union(
+            stroke("M3 7H6L9 3L14 10L17 7H21"),
+            *(
+                line_v(x, top, 21 - top, 2.5)
+                for x, top in [(4, 16), (9.33, 13), (14.67, 15), (20, 18)]
+            ),
+        ),
+    },
+    {
+        "name": "waveform_time",
+        "category": "Meters & Visualizers",
+        "aliases": [],
+        "description": "A tapered waveform crossed by a time cursor for time-domain analysis",
+        "shape": union(
+            stroke("M3 6V18M7 8V16M17 10V14M21 11V13"),
+            line_v(12, 5, 17, 1.6),
+            shape("M8.5 2H15.5V4L12 7.5L8.5 4Z"),
+        ),
+    },
+    {
+        "name": "audio_capture",
+        "category": "Meters & Visualizers",
+        "aliases": [],
+        "description": "A waveform held by a pushpin for a retained take or reference",
+        "shape": union(
+            stroke("M3 15.5V17.5M7.5 14.5V18.5M12 11V21M16.5 14.5V18.5M21 15.5V17.5"),
+            shape("M7.5 2H16.5V4H14V7L17 9.5V11.5H7V9.5L10 7V4H7.5Z"),
+        ),
+    },
+    {
+        "name": "sample_map",
+        "category": "Arrangement & Piano Roll",
+        "aliases": [],
+        "description": "Two offset zones above a keyboard for mapping samples to keys",
+        "shape": union(
+            rect(2, 6.5, 8.5, 3, 0.8),
+            rect(12, 2, 10, 3, 0.8),
+            stroke_rect(2, 11.5, 20, 10.5, 1.8, 1),
+            rect(6.8, 11.5, 3.6, 6),
+            rect(13.6, 11.5, 3.6, 6),
+            line_v(8.6, 17, 4, 1.3),
+            line_v(15.4, 17, 4, 1.3),
+        ),
+    },
+    {
+        "name": "inspector",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A narrow panel with a selected row and two sliders for inspecting properties",
+        "shape": union(
+            stroke_rect(4, 2, 16, 20, 1.8, 2),
+            rect(7.3, 5.3, 9.4, 3),
+            line_h(7.3, 11.8, 9.4, 1.5),
+            circle(14, 11.8, 1.8),
+            line_h(7.3, 16.6, 9.4, 1.5),
+            circle(10, 16.6, 1.8),
+        ),
+    },
+    {
+        "name": "detach_panel",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "An arrow from a parent frame to an outside pane for detaching a panel",
+        "shape": union(
+            stroke("M10 4H3V21H20V14"),
+            rect(15.5, 2, 7, 6, 1),
+            stroke("M6.5 17.5L13.5 10.5M8.5 10.5H13.5V15.5"),
+        ),
+    },
+    {
+        "name": "dock_panel",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "An arrow returning to a pane inside its parent frame for docking a panel",
+        "shape": union(
+            stroke("M10 4H3V21H20V14"),
+            rect(6, 12.5, 7, 6, 1),
+            stroke("M21 3L14 10M14 5V10H19"),
+        ),
+    },
+    {
+        "name": "panel_top",
+        "category": "Application & GUI",
+        "aliases": ["DOCK_TOP"],
+        "description": "Window layout toggle with a highlighted top panel",
+        "shape": union(
+            stroke_rect(2, 3, 20, 18, 2.0, 2.0),
+            rect(3, 4, 18, 5.5),
+        ),
+    },
 ]
 
 

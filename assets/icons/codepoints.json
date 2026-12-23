@@ -416,5 +416,15 @@
   "instrument_bass": "E19E",
   "instrument_lead": "E19F",
   "instrument_drums": "E1A0",
-  "auto_arrange": "E1A1"
+  "auto_arrange": "E1A1",
+  "render_note": "E1A2",
+  "mixer_tap": "E1A3",
+  "analysis_overview": "E1A4",
+  "waveform_time": "E1A5",
+  "audio_capture": "E1A6",
+  "sample_map": "E1A7",
+  "inspector": "E1A8",
+  "detach_panel": "E1A9",
+  "dock_panel": "E1AA",
+  "panel_top": "E1AB"
 }
