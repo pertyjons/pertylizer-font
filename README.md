@@ -2,12 +2,12 @@
 
 <!-- badges -->
 [![Build status](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/pertyjons/pertylizer-font/actions/workflows/check.yml)
-[![Font version 1.428](https://img.shields.io/badge/version-1.428-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
-[![428 icons](https://img.shields.io/badge/icons-428-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
+[![Font version 1.430](https://img.shields.io/badge/version-1.430-90baff)](https://github.com/pertyjons/pertylizer-font/releases/latest)
+[![430 icons](https://img.shields.io/badge/icons-430-62cfa8)](https://pertyjons.github.io/pertylizer-font/)
 <!-- end badges -->
 
 Pertylizer Font was created primarily for [Pertylizer](https://github.com/pertyjons/pertylizer),
-a modular audio workstation written in Rust. You can also use its <!-- count -->428<!-- end count -->
+a modular audio workstation written in Rust. You can also use its <!-- count -->430<!-- end count -->
 monochrome icons in other audio applications, synthesizers and plug-ins as a TrueType font or individual SVGs.
 
 ![Transport, synthesis, mixing and effects icons with the Amiga and Commodore emblems](assets/sample.svg)
@@ -444,6 +444,8 @@ In this README, use **Ctrl+F** or **⌘F** to search by name, alias or codepoint
 | ![missing sample](assets/icons/src/missing_sample.svg) | `missing_sample` | `U+E16E` | `OFFLINE_SAMPLE` |
 | ![more](assets/icons/src/more.svg) | `more` | `U+E0A3` | `MORE_VERT` |
 | ![more horizontal](assets/icons/src/more_horizontal.svg) | `more_horizontal` | `U+E0F1` | `MORE_HORIZ`, `ELLIPSIS` |
+| ![move panel](assets/icons/src/move_panel.svg) | `move_panel` | `U+E1AC` | — |
+| ![overlay panel](assets/icons/src/overlay_panel.svg) | `overlay_panel` | `U+E1AD` | — |
 | ![oversampling](assets/icons/src/oversampling.svg) | `oversampling` | `U+E172` | `UPSAMPLE` |
 | ![palette](assets/icons/src/palette.svg) | `palette` | `U+E099` | `COLOR_PICKER` |
 | ![panel bottom](assets/icons/src/panel_bottom.svg) | `panel_bottom` | `U+E10D` | `DOCK_BOTTOM` |
@@ -581,9 +583,9 @@ aliases and codepoints. Names and aliases must be unambiguous regardless of case
 
 - For a new icon, choose an unused codepoint from `U+E000`–`U+F8FF`.
   Use four uppercase hex digits without the `U+` prefix in
-  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E1AC"`.
+  [codepoints.json](assets/icons/codepoints.json), for example `"new_icon": "E1AE"`.
 - Append a matching line to [icon-compatibility.txt](scripts/icon-compatibility.txt)
-  with space-separated fields, for example `E1AC new_icon EXAMPLE_ALIAS`.
+  with space-separated fields, for example `E1AE new_icon EXAMPLE_ALIAS`.
   When adding an alias to an existing icon, append it to the corresponding line too.
 - Run `python scripts/build_font.py` after editing. It regenerates the TTF, SVGs,
   catalogue, banner, icon count and README tables. Edit the generator for table layout changes.

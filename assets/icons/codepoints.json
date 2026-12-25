@@ -426,5 +426,7 @@
   "inspector": "E1A8",
   "detach_panel": "E1A9",
   "dock_panel": "E1AA",
-  "panel_top": "E1AB"
+  "panel_top": "E1AB",
+  "move_panel": "E1AC",
+  "overlay_panel": "E1AD"
 }

@@ -5151,6 +5151,33 @@ ICONS = [
             rect(3, 4, 18, 5.5),
         ),
     },
+    {
+        "name": "move_panel",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A pane inside a frame with arrows towards all four edges for moving a panel",
+        "shape": union(
+            stroke_rect(2, 2, 20, 20, 2, 2),
+            rect(10, 10, 4, 4, 0.5),
+            shape("M12 5.5L14.5 8.4H9.5Z"),
+            shape("M12 18.5L9.5 15.6H14.5Z"),
+            shape("M5.5 12L8.4 9.5V14.5Z"),
+            shape("M18.5 12L15.6 14.5V9.5Z"),
+        ),
+    },
+    {
+        "name": "overlay_panel",
+        "category": "Application & GUI",
+        "aliases": [],
+        "description": "A side pane in front of an editor frame that continues behind it",
+        "shape": union(
+            subtract(
+                stroke_rect(2, 5, 20, 14, 2, 2),
+                rect(8.4, 1, 10.2, 22),
+            ),
+            rect(10, 2, 7, 20, 1),
+        ),
+    },
 ]
 
 

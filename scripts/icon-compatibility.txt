@@ -426,3 +426,5 @@ E1A8 inspector
 E1A9 detach_panel
 E1AA dock_panel
 E1AB panel_top DOCK_TOP
+E1AC move_panel
+E1AD overlay_panel
